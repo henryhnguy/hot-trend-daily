@@ -1,0 +1,98 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Từ khóa 'tháng 11' ghi nhận lượng tìm kiếm đột biến (50.000+ lượt) vào ngày cuối cùng của tháng",
+      "Người hâm mộ thể thao tìm kiếm sôi nổi về bóng đá châu Âu với 'dortmund đấu với leverkusen' (1.000+ lượt) và 'dortmund' (1.000+ lượt)",
+      "Giải VĐQG Ý thu hút sự chú ý qua từ khóa 'calcio como đấu với juventus' (1.000+ lượt) cùng các biến thể 'como vs' (500+) và 'como' (200+)",
+      "Giải bóng đá Ngoại hạng Anh giữ nhiệt qua lượng truy vấn 'bảng xếp hạng nha' (100+ lượt) sau loạt trận vòng 12",
+      "Các trận cầu quốc tế khác như 'thứ hạng của as roma gặp a.c. monza' (200+) và 'real sociedad đấu với sevilla' (100+) ghi nhận tương tác đều đặn",
+      "Từ khóa 'máy bay' cũng vào top quan tâm trong ngày (200+ lượt)"
+    ],
+    "Facebook": [
+      "Thông tin mưa lũ dồn dập tại miền Trung (Gia Lai, Quảng Ngãi, Đắk Lắk, Khánh Hòa) nhận lượng tương tác lớn, đặc biệt là hình ảnh xe cộ chạy lụt và lực lượng chức năng cứu hộ người dân",
+      "Cộng đồng mạng xúc động chia sẻ câu chuyện kỳ diệu về liệt sĩ trở về đoàn tụ sau 40 năm nhận giấy báo tử tại Hà Tĩnh",
+      "Các fanpage bóng đá bùng nổ tranh luận xung quanh trận cầu đinh vòng 12 Ngoại hạng Anh giữa Arsenal và Man City cùng tình cảnh khủng hoảng của Man Utd",
+      "Vụ hỏa hoạn tại nhà thờ hơn 100 năm tuổi ở Ninh Bình được nhiều trang tin địa phương và người dân theo dõi, chia sẻ tiếc nuối",
+      "Các thông tin cảnh báo an ninh, bảo vệ tài sản cuối năm như thủ đoạn lừa đảo và kiểm soát vi phạm giao thông tiếp tục được cộng đồng lan tỏa"
+    ],
+    "TikTok": [
+      "Nhiều tài khoản chia sẻ video hiện trường nước lũ dâng cao, cảnh giải cứu người dân và học sinh ở miền Trung thu hút lượt xem cao",
+      "Video ghi lại khoảnh khắc đoàn tụ gia đình đầy xúc động của người lính sau hàng chục năm xa cách chạm đến cảm xúc người xem",
+      "Các đoạn clip ngắn phân tích pha bóng VAR gây tranh cãi trận Arsenal - Man City và phản ứng của các huấn luyện viên được reup liên tục",
+      "Xu hướng làm video tổng kết tháng 11, đón chào tháng 12 xuất hiện phổ biến trong giới trẻ",
+      "Các video tin tức trích xuất camera giao thông và cảnh báo an toàn thu hút lượng tương tác tự nhiên ổn định"
+    ],
+    "X + Threads": [
+      "Cư dân mạng Threads bàn tán rôm rả về biến động bảng xếp hạng Ngoại hạng Anh và những tranh cãi xoay quanh quyết định của trọng tài",
+      "Nhiều bài đăng cập nhật tình hình thời tiết miền Trung, nhắc nhở người thân và bạn bè vùng lũ chú ý an toàn",
+      "Các chủ đề về lối sống, câu chuyện nhân văn tử tế trong cuộc sống đời thường nhận được lượng repost và đồng cảm cao",
+      "Bàn luận nhanh về các giải bóng đá lớn ở châu Âu và những bất ngờ tại đấu trường thể thao quốc tế"
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Mưa lũ lớn gây ngập sâu tại 4 tỉnh miền Trung, nhiều nơi bị chia cắt",
+      "reason": "Chủ đề khẩn cấp có tính cảnh báo an toàn cộng đồng cao, xuất hiện đồng loạt trên các báo lớn và nhận tương tác chia sẻ mạnh từ người dân.",
+      "source_url": "https://vnexpress.net/mua-lu-gay-ngap-o-4-tinh-mien-trung-5150082.html"
+    },
+    {
+      "rank": 2,
+      "title": "Arsenal hòa nghẹt thở Man City, biến động nóng bảng xếp hạng Ngoại hạng Anh",
+      "reason": "Khớp trực tiếp từ khóa Google Trends 'bảng xếp hạng nha', đề tài thể thao thu hút lượng thảo luận rất lớn trên toàn mạng xã hội sau loạt trận rạng sáng.",
+      "source_url": "https://vnexpress.net/arsenal-hoa-man-city-trong-tran-cau-tranh-cai-o-ngoai-hang-anh-5150321.html"
+    },
+    {
+      "rank": 3,
+      "title": "Xúc động người lính trở về đoàn tụ gia đình tại Hà Tĩnh sau 40 năm báo tử",
+      "reason": "Câu chuyện mang tính viral cảm xúc cực cao, chạm vào lòng trắc ẩn và lan tỏa năng lượng tích cực mạnh mẽ trên fanpage cộng đồng.",
+      "source_url": "https://dantri.com.vn/dt360/liet-si-hy-sinh-40-nam-truoc-bat-ngo-tro-ve-nguoi-than-vo-oa-20261129142654487.htm"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Mưa lũ lớn gây ngập sâu tại 4 tỉnh miền Trung, nhiều nơi bị chia cắt",
+      "body_markdown": "KHẨN CẤP: MƯA LŨ DỒN DẬP TẠI MIỀN TRUNG, 4 TỈNH NGẬP SÂU VÀ CHIA CẮT NHIỀU NƠI!\n\nMưa lớn kéo dài liên tục đã khiến nhiều khu vực tại Gia Lai, Quảng Ngãi, Đắk Lắk và Khánh Hòa chìm trong biển nước. Nước lũ từ thượng nguồn đổ về cuồn cuộn, dòng chảy xiết gây sạt lở nghiêm trọng và buộc hàng nghìn người dân phải tất bật di dời tài sản để chạy lũ.\n\nTại Nha Trang và Quy Nhơn, nhiều tuyến đường và khu dân cư ghi nhận mức ngập sâu đến 1,5 mét. Để tránh nguy cơ hỏng hóc tài sản, hàng trăm chủ xe ô tô đã phải xếp hàng nối đuôi đưa phương tiện lên các cây cầu và điểm cao để lánh nạn. Sự cố mưa lũ cũng làm cuốn trôi gần 10 mét nền đường sắt Bắc - Nam đoạn qua Gia Lai, khiến ngành đường sắt phải khẩn trương huy động lực lượng công nhân dầm mưa khắc phục và điều động ô tô trung chuyển gần 1.800 hành khách.\n\nHiện tại các lực lượng cứu hộ địa phương đang ứng trực xuyên ngày đêm để hỗ trợ sơ tán người dân, đặc biệt là người già và trẻ nhỏ tại các vùng trũng thấp ven sông suối.\n\nKhu vực bà con đang sinh sống hiện tình hình mưa lũ ra sao rồi? Hãy để lại bình luận cập nhật tình hình bên dưới và chia sẻ ngay bài viết để người thân, bạn bè vùng trũng chủ động các biện pháp an toàn!",
+      "hashtags": [
+        "#TinNong",
+        "#MuaLuMienTrung",
+        "#ThoiTiet",
+        "#CanhBaoLuLut"
+      ],
+      "timing": "11h30–12h00 hôm nay (khung giờ nghỉ trưa có lưu lượng truy cập cao, tối ưu tiếp cận cảnh báo an toàn)",
+      "source_url": "https://vnexpress.net/mua-lu-gay-ngap-o-4-tinh-mien-trung-5150082.html",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Arsenal hòa nghẹt thở Man City, biến động nóng bảng xếp hạng Ngoại hạng Anh",
+      "body_markdown": "ĐẠI CHIẾN NGHẸT THỞ: ARSENAL VÀ MAN CITY CHIA ĐIỂM TRONG TRẬN CẦU ĐẦY TRANH CÃI VAR!\n\nVòng 12 giải Ngoại hạng Anh vừa chứng kiến màn đối đầu đỉnh cao nhưng cũng không ít kịch tính giữa hai ứng viên vô địch Arsenal và Manchester City tại sân Emirates. Trận đấu khép lại với tỷ số hòa 2-2 sau màn rượt đuổi tỷ số không khoan nhượng từ hai bên.\n\nDù hai lần bị Man City vượt lên dẫn trước, Arsenal vẫn thể hiện bản lĩnh kiên cường để gỡ hòa. Tuy nhiên, tâm điểm sau trận đấu lại thuộc về hàng loạt quyết định gây tranh cãi từ tổ VAR, đỉnh điểm là tình huống bóng chạm tay Viktor Gyokeres ở những phút cuối nhưng trọng tài không thổi phạt đền, khiến cổ động viên hai đội tranh luận nảy lửa.\n\nCục diện bảng xếp hạng Ngoại hạng Anh sau vòng 12 tiếp tục xáo trộn mạnh mẽ. Trong khi nhóm đầu ghìm chân nhau, ở nửa dưới bảng đấu, Man Utd vừa trải qua trận thua bẽ bàng 0-4 trước Brentford và đang ngụp lặn ở vị trí áp chót, chỉ thoát khỏi đáy bảng nhờ thất bại của đối thủ cạnh tranh trực tiếp.\n\nTheo bạn tình huống cuối trận có xứng đáng thổi phạt đền hay không? Cục diện bảng xếp hạng mùa này sẽ còn biến động thế nào?",
+      "hashtags": [
+        "#NgoaiHangAnh",
+        "#Arsenal",
+        "#ManCity",
+        "#BangXepHangNHA",
+        "#BongDa"
+      ],
+      "timing": "15h30–16h00 hôm nay (khung giờ chiều khi người hâm mộ thể thao tìm kiếm tin tức và bảng xếp hạng)",
+      "source_url": "https://vnexpress.net/arsenal-hoa-man-city-trong-tran-cau-tranh-cai-o-ngoai-hang-anh-5150321.html",
+      "image_file": "bai-2.png"
+    },
+    {
+      "n": 3,
+      "topic_title": "Xúc động người lính trở về đoàn tụ gia đình tại Hà Tĩnh sau 40 năm báo tử",
+      "body_markdown": "PHÉP MÀU ĐỜI THỰC: VỠ ÒA KHOẢNH KHẮC NGƯỜI LÍNH TRỞ VỀ ĐOÀN TỤ SAU 40 NĂM NHẬN GIẤY BÁO TỬ!\n\nMột cuộc hội ngộ ngỡ như chỉ có trong phim vừa diễn ra tại tỉnh Hà Tĩnh, mang đến niềm hạnh phúc khôn xiết cho cả một gia đình sau suốt bốn thập kỷ ngóng trông và khắc khoải.\n\nSau hàng chục năm được đơn vị và chính quyền báo tử, liệt sĩ Phan Hữu Thao bất ngờ bình an trở về ngay trước sự ngỡ ngàng của người thân và chòm xóm. Khi bóng dáng thân quen bước qua cánh cổng nhà, cả gia đình như không tin vào mắt mình trước khi vỡ òa trong những giọt nước mắt nghẹn ngào.\n\nSuốt 40 năm qua, bàn thờ và di ảnh của ông luôn được gia đình chăm sóc hương khói trong nỗi đau thương mất mát vô hạn. Việc người thân trở về lành lặn bằng xương bằng thịt sau ngần ấy năm tháng lưu lạc thực sự là món quà vô giá, một cái kết viên mãn xua tan bao giọt nước mắt nhớ thương đằng đẵng của mẹ già và người thân.\n\nCuộc sống đôi khi vẫn luôn tồn tại những điều kỳ diệu như vậy. Cùng gửi một lời chúc mừng ấm áp và chia vui với niềm hạnh phúc trọn vẹn của gia đình bác nhé!",
+      "hashtags": [
+        "#CauChuyenNhanVan",
+        "#DoanTuGiaDinh",
+        "#AmApTinhNguoi",
+        "#TinNongXaHoi"
+      ],
+      "timing": "19h30–20h15 hôm nay (khung giờ tối thảnh thơi, độc giả dễ đồng cảm và lan tỏa bài viết cảm xúc ấm áp)",
+      "source_url": "https://dantri.com.vn/dt360/liet-si-hy-sinh-40-nam-truoc-bat-ngo-tro-ve-nguoi-than-vo-oa-20261129142654487.htm",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "3 chủ đề được tuyển chọn nghiêm ngặt theo 3 mảng hoàn toàn khác nhau để tối ưu thuật toán fanpage: Bài 1 thuộc mảng Thời sự - Cảnh báo thiên tai (ngập lụt 4 tỉnh miền Trung); Bài 2 thuộc mảng Thể thao quốc tế đón sóng tìm kiếm Google Trends ('bảng xếp hạng nha'); Bài 3 thuộc mảng Cảm xúc nhân văn (liệt sĩ trở về sau 40 năm). Tất cả dữ liệu và tên nhân vật đều lấy chuẩn xác từ bài báo gốc, không thêm thắt chi tiết ngoài nguồn."
+}
