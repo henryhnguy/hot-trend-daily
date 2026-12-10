@@ -1,0 +1,94 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Từ khóa 'vietjet' ghi nhận mức tăng trưởng tìm kiếm đột biến (500+ lượt tìm kiếm)",
+      "Cụm từ 'tử vi 12 con giáp' được tra cứu nhiều dịp cận kề cuối năm (500+ lượt tìm kiếm)",
+      "Từ khóa 'vietlott mega 6/45' thu hút người theo dõi kết quả xổ số (500+ lượt tìm kiếm)",
+      "Chủ đề công nghệ 'waymo' tăng nhiệt tìm kiếm liên quan đến xe tự hành (500+ lượt tìm kiếm)",
+      "Từ khóa quân sự 'tàu sân bay' và thông tin quốc phòng được quan tâm (500+ lượt tìm kiếm)",
+      "Các từ khóa như 'galaxy', 'lotte', 'philippines', 'giảng viên', 'konsa' duy trì lượng tra cứu vừa phải (100+ lượt tìm kiếm)"
+    ],
+    "Facebook": [
+      "Cộng đồng mạng sôi nổi bàn tán về kết quả kịch tính lượt trận rạng sáng Champions League giữa Real Madrid và Arsenal",
+      "Các diễn đàn giao thông và tin tức địa phương chia sẻ câu chuyện xúc động, thót tim về pha cứu người thoát khỏi mũi tàu hỏa",
+      "Thời tiết biến động mạnh ở cả hai miền (Bắc trở rét, Nam triều cường) nhận được nhiều lượt chia sẻ nhắc nhở người thân"
+    ],
+    "TikTok": [
+      "Nhiều clip cắt lại các bàn thắng đẹp mắt và khoảnh khắc siêu sao tỏa sáng tại Champions League leo xu hướng",
+      "Trào lưu chia sẻ hình ảnh check-in Nhà thờ Đức Bà lên đèn Giáng sinh thu hút giới trẻ",
+      "Nhiều tài khoản reup video câu chuyện người tốt việc tốt và các tình huống giao thông thực tế"
+    ],
+    "X + Threads": [
+      "Thảo luận sôi nổi của cộng đồng người hâm mộ bóng đá về phong độ đỉnh cao của Mbappe và cục diện cúp châu Âu",
+      "Các chủ đề về biến động giá vàng, quyết định lãi suất của Fed và xu hướng công nghệ AI cuối năm được trao đổi nhiều"
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Mbappe rực sáng nhấn chìm Arsenal ở Champions League",
+      "reason": "Sự kiện thể thao tâm điểm rạng sáng nay được hầu hết các đầu báo lớn đưa tin đồng loạt với lượng độc giả quan tâm rất cao.",
+      "source_url": "https://dantri.com.vn/the-thao/mbappe-toa-sang-real-madrid-ha-guc-arsenal-tai-emirates-20261210054206849.htm"
+    },
+    {
+      "rank": 2,
+      "title": "Thót tim khoảnh khắc kéo cụ ông thoát chết trước mũi tàu hỏa",
+      "reason": "Câu chuyện mang tính nhân văn sâu sắc, hình ảnh người tốt việc tốt quả cảm tạo cảm xúc tích cực và tính lan tỏa cộng đồng rất lớn.",
+      "source_url": "https://dantri.com.vn/thoi-su/nu-nhan-vien-cuu-ong-lao-truoc-mui-tau-toi-chi-biet-chay-bat-mang-20261210084639618.htm"
+    },
+    {
+      "rank": 3,
+      "title": "Miền Bắc đón không khí lạnh, chấm dứt đợt nóng bất thường",
+      "reason": "Thông tin đời sống dân sinh thiết thực tác động trực tiếp đến sinh hoạt, sức khỏe người dân, có tính chia sẻ cao.",
+      "source_url": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-cham-dut-dot-nong-nhu-mua-he-5154054.html"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Mbappe rực sáng nhấn chìm Arsenal ở Champions League",
+      "body_markdown": "Đêm thi đấu thăng hoa của dàn sao Real Madrid ngay tại sân Emirates!\n\nRạng sáng 10/12, trận đại chiến lượt thứ 6 vòng bảng Champions League giữa Arsenal và Real Madrid đã diễn ra vô cùng kịch tính với 6 bàn thắng được ghi. Kylian Mbappe tiếp tục chứng minh đẳng cấp ngôi sao hàng đầu khi mở tỷ số ngay phút thứ 2 và hoàn tất cú đúp chói sáng, góp công lớn giúp Kền Kền Trắng hạ gục Pháo thủ với tỷ số chung cuộc 4-2.\n\nChiến thắng thuyết phục trên đất Anh không chỉ đưa Real Madrid chính thức giành vé sớm bước vào vòng knock-out mà còn khẳng định bản lĩnh của nhà đương kim vô địch ở những thời khắc quyết định. Về phía Arsenal, dù nỗ lực bám đuổi nhưng những khoảng trống nơi hàng phòng ngự đã khiến đại diện nước Anh phải nhận thất bại nặng nề trên sân nhà.\n\nBạn đánh giá thế nào về màn trình diễn của Mbappe và cơ hội vô địch của Real Madrid mùa này? Hãy để lại bình luận bên dưới nhé!",
+      "hashtags": [
+        "#ChampionsLeague",
+        "#Mbappe",
+        "#RealMadrid",
+        "#Arsenal",
+        "#TinBongDa"
+      ],
+      "timing": "11h30–12h30 hôm nay (khung giờ nghỉ trưa, người hâm mộ thể thao tranh thủ cập nhật kết quả các trận đấu rạng sáng)",
+      "source_url": "https://dantri.com.vn/the-thao/mbappe-toa-sang-real-madrid-ha-guc-arsenal-tai-emirates-20261210054206849.htm",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Thót tim khoảnh khắc kéo cụ ông thoát chết trước mũi tàu hỏa",
+      "reason": "Câu chuyện mang tính nhân văn sâu sắc, hình ảnh người tốt việc tốt quả cảm tạo cảm xúc tích cực và tính lan tỏa cộng đồng rất lớn.",
+      "body_markdown": "Một giây chậm trễ có thể phải trả giá bằng cả sinh mạng, nhưng lòng dũng cảm đã làm nên điều kỳ diệu!\n\nSự việc nghẹt thở vừa diễn ra khi một cụ ông không may trượt ngã ngay trên đường ray trong lúc đoàn tàu đang lao tới rất gần. Trong tình huống ngàn cân treo sợi tóc, chị Thúy - một nữ nhân viên gác chắn đường ngang - đã không màng nguy hiểm, vừa chạy bạt mạng hơn 200m vừa phát tín hiệu dừng tàu khẩn cấp.\n\nCùng với sự hỗ trợ kịp thời của một nam thanh niên đi đường, cả hai đã kịp kéo cụ ông rời khỏi đường ray chỉ tích tắc trước khi đoàn tàu chạy qua. Cụ ông may mắn bảo toàn tính mạng trong sự thở phào nhẹ nhõm của những người chứng kiến.\n\nHành động phản xạ dũng cảm, quyết đoán quên mình cứu người của nữ nhân viên và người dân xứng đáng nhận ngàn lời khen ngợi. Đồng thời, đây cũng là lời nhắc nhở tất cả chúng ta luôn phải tuyệt đối quan sát cẩn thận khi di chuyển qua các điểm giao cắt đường sắt.\n\nHãy thả tim và chia sẻ câu chuyện đẹp này để lan tỏa năng lượng tích cực hôm nay!",
+      "hashtags": [
+        "#NguoiTotViecTot",
+        "#CuuNguoi",
+        "#AnToanGiaoThong",
+        "#AmApLongNguoi"
+      ],
+      "timing": "15h30–16h30 hôm nay (khung giờ buổi chiều, thích hợp cho các bài viết nhân văn truyền cảm hứng tích cực)",
+      "source_url": "https://dantri.com.vn/thoi-su/nu-nhan-vien-cuu-ong-lao-truoc-mui-tau-toi-chi-biet-chay-bat-mang-20261210084639618.htm",
+      "image_file": "bai-2.jpg"
+    },
+    {
+      "n": 3,
+      "topic_title": "Miền Bắc đón không khí lạnh, chấm dứt đợt nóng bất thường",
+      "reason": "Thông tin đời sống dân sinh thiết thực tác động trực tiếp đến sinh hoạt, sức khỏe người dân, có tính chia sẻ cao.",
+      "body_markdown": "Chấm dứt những ngày mùa đông mà ngỡ như mùa hè, miền Bắc chính thức chuyển lạnh!\n\nSau đợt nắng nóng bất thường kéo dài với nền nhiệt nhiều nơi chạm ngưỡng 34 độ C, từ tối qua và hôm nay miền Bắc đã bắt đầu chịu ảnh hưởng của đợt không khí lạnh mới. Đợt chuyển mùa này kèm theo mưa rào rải rác khiến nền nhiệt toàn khu vực giảm sâu, mang lại cảm giác mát mẻ dễ chịu sau chuỗi ngày oi bức hiếm thấy giữa tháng 12.\n\nSự thay đổi nhiệt độ đột ngột trong khoảng thời gian ngắn rất dễ gây các bệnh về đường hô hấp và tim mạch, đặc biệt đối với người già và trẻ nhỏ. Mọi người khi ra đường cần chuẩn bị áo ấm phù hợp, mang theo áo mưa và giữ ấm cơ thể khi nhiệt độ giảm sâu hơn về đêm.\n\nNhiệt độ chỗ bạn hiện tại đang là bao nhiêu độ rồi? Hãy chia sẻ ngay tình hình thời tiết khu vực của bạn và nhắc nhở người thân giữ ấm nhé!",
+      "hashtags": [
+        "#ThoiTiet",
+        "#KhongKhiLanh",
+        "#MuaDong",
+        "#TinXaHoi"
+      ],
+      "timing": "19h00–20h00 hôm nay (khung giờ vàng buổi tối, lượng người online đông đảo để xem tin tức sinh hoạt ngày mai)",
+      "source_url": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-cham-dut-dot-nong-nhu-mua-he-5154054.html",
+      "image_file": "bai-3.webp"
+    }
+  ],
+  "notes": "3 bài viết đã bám sát 3 mảng nội dung hoàn toàn khác biệt: Thể thao quốc tế đỉnh cao, Người tốt việc tốt đời sống nhân văn, và Cảnh báo sức khỏe thời tiết dân sinh. Toàn bộ thông tin, số liệu và source_url đều trích xuất trực tiếp từ các nguồn báo chính thống trong tệp dữ liệu được cung cấp."
+}
