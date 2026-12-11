@@ -1,0 +1,92 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Từ khóa 'pháo' dẫn đầu danh sách tìm kiếm với lưu lượng trên 2.000 lượt (approx_traffic: 2000+)",
+      "Tìm kiếm liên quan đến công nghệ và thương hiệu điện tử 'samsung' đạt lưu lượng trên 1.000 lượt (approx_traffic: 1000+)",
+      "Nghệ sĩ 'kim tử long' thu hút sự chú ý của người dùng mạng với lượng tìm kiếm trên 1.000 lượt (approx_traffic: 1000+)",
+      "Chính trị quốc tế có từ khóa 'thủ tướng israel benjamin netanyahu' ghi nhận hơn 500 lượt tìm kiếm (approx_traffic: 500+)",
+      "Từ khóa 'phó hiệu trưởng' ghi nhận lượng quan tâm với hơn 500 lượt tìm kiếm (approx_traffic: 500+)",
+      "Các chủ đề thể thao và giải trí quốc tế như 'warriors vs nuggets', 'the last of us', 'solar eclipse' đạt trên 100 lượt tìm kiếm mỗi chủ đề (approx_traffic: 100+)"
+    ],
+    "Facebook": [
+      "Cộng đồng mạng quan tâm và chia sẻ nhiều về câu chuyện tìm thấy hai cháu bé đi lạc hơn 50km tại Lào Cai sau hai ngày đêm sống sót giữa rừng núi.",
+      "Vụ tai nạn gãy gập xương đùi khi chơi pickleball tại Hải Phòng nhận được sự chú ý lớn, thổi bùng tranh luận về an toàn trong luyện tập thể thao phong trào.",
+      "Thông tin đấu giá thành công 3.790 căn hộ tái định cư Thủ Thiêm với số tiền hơn 18.300 tỷ đồng sau 4 lần thất bại được các hội nhóm theo dõi đô thị và đời sống bàn tán sôi nổi."
+    ],
+    "TikTok": [
+      "Các video ngắn trích xuất tư liệu tìm kiếm cứu nạn hai bé trai vùng cao thu hút lượt xem và bình luận tích cực nhờ kết thúc ấm áp.",
+      "Nội dung chia sẻ về chấn thương thể thao, phân tích kỹ thuật di chuyển an toàn khi chơi pickleball và cách phòng tránh chấn thương khớp xương được lan tỏa nhanh.",
+      "Nhiều nhà sáng tạo nội dung cập nhật các thông tin cảnh báo chiêu trò lừa đảo trực tuyến khi săn khuyến mãi dịp 12/12."
+    ],
+    "X + Threads": [
+      "Bàn luận sôi nổi về sự thay đổi người đứng đầu chính phủ tại Israel sau khi ông Benjamin Netanyahu rời ghế Thủ tướng.",
+      "Các bài đăng trên Threads tập trung vào kinh nghiệm tập luyện thể thao an toàn sau ca chấn thương xương đùi khi thi đấu môn thể thao đang thịnh hành.",
+      "Người dùng chia sẻ góc nhìn về thị trường bất động sản và các dự án an sinh xã hội sau phiên đấu giá khu tái định cư Thủ Thiêm."
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Tìm thấy hai bé trai đi lạc hơn 50km, ngủ trong bụi chuối ở Lào Cai",
+      "reason": "Chủ đề xã hội nhân văn có tính lan tỏa cảm xúc mạnh mẽ, xuất hiện đồng thời trên cả VnExpress và Dân trí với diễn biến ly kỳ và kết thúc an toàn.",
+      "source_url": "https://vnexpress.net/tim-thay-hai-be-trai-di-lac-hon-50-km-trong-bui-chuoi-5154902.html"
+    },
+    {
+      "rank": 2,
+      "title": "Cảnh báo chấn thương thể thao: Người phụ nữ gãy xương đùi khi cứu bóng pickleball",
+      "reason": "Chủ đề mang tính cảnh báo an toàn sức khỏe cộng đồng cao, liên quan trực tiếp đến bộ môn thể thao đang rất thịnh hành, xuất hiện trên cả 3 báo lớn (VnExpress, Dân trí, Thanh Niên).",
+      "source_url": "https://dantri.com.vn/suc-khoe/co-gai-gay-xuong-dui-khi-choi-pickleball-ke-ve-khoanh-khac-lao-don-bong-20261211091509042.htm"
+    },
+    {
+      "rank": 3,
+      "title": "Đấu giá thành công 3.790 căn hộ tái định cư Thủ Thiêm hơn 18.300 tỷ đồng",
+      "reason": "Sự kiện kinh tế - đời sống đô thị nổi bật được đồng loạt đưa tin trên Dân trí và Thanh Niên, giải quyết điểm nghẽn tồn tại từ năm 2017 sau 4 lần đấu giá bất thành.",
+      "source_url": "https://thanhnien.vn/dau-gia-thanh-cong-3790-can-ho-thu-thiem-duoc-hon-18313-ti-dong-185261211103648822.htm"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Tìm thấy hai bé trai đi lạc hơn 50km, ngủ trong bụi chuối ở Lào Cai",
+      "body_markdown": "PHÉP MÀU GIỮA RỪNG NÚI: HAI BÉ TRAI ĐI LẠC HƠN 50KM ĐƯỢC TÌM THẤY BÌNH AN SAU 2 NGÀY ĐÊM\n\nMột cuộc tìm kiếm nghẹt thở vừa khép lại với kết quả trọn vẹn tại Lào Cai. Tối ngày 10/12, lực lượng công an đã tìm thấy hai bé trai 6 tuổi và 13 tuổi (ngụ tại xã Thượng Hà) sau hơn 2 ngày đi lạc trong rừng sâu.\n\nTrước đó, từ sáng ngày 8/12, hai cháu nhỏ đã rời nhà với ý định đi xuống Hải Phòng. Do không biết đường, các em đã đi bộ hơn 50km qua các cung đường đồi núi hiểm trở, trong đó có cháu phải đi chân đất. Giữa thời tiết giá lạnh, hai anh em đã trải qua hai đêm ngủ tạm trong bụi chuối, phải gom lá khô đắp lên người để tránh rét.\n\nMay mắn mỉm cười khi lực lượng chức năng kịp thời phát hiện hai bé tại khu vực đồi vắng trong tình trạng kiệt sức nhưng sức khỏe cơ bản ổn định. Ngay sau đó, hai em đã được đưa về đoàn tụ cùng gia đình trong sự vỡ òa của người thân và bà con lối xóm.\n\nSự việc là lời nhắc nhở sâu sắc tới các bậc phụ huynh về việc theo sát con trẻ, đặc biệt là các em nhỏ ở khu vực đồi núi phức tạp.\n\nBạn nghĩ sao về hành trình sinh tồn kỳ diệu này của hai em nhỏ?",
+      "hashtags": [
+        "#TinNongXaHoi",
+        "#LaoCai",
+        "#GiaiCuu",
+        "#TinhCamGiaDinh"
+      ],
+      "timing": "11h30–12h30 hôm nay (khung giờ nghỉ trưa, người dùng có nhiều thời gian đọc và tương tác mạnh với câu chuyện cảm xúc, nhân văn)",
+      "source_url": "https://vnexpress.net/tim-thay-hai-be-trai-di-lac-hon-50-km-trong-bui-chuoi-5154902.html",
+      "image_file": "bai-1.webp"
+    },
+    {
+      "n": 2,
+      "topic_title": "Cảnh báo chấn thương thể thao: Người phụ nữ gãy xương đùi khi cứu bóng pickleball",
+      "body_markdown": "CẢNH BÁO TAI NẠN THỂ THAO: LAO NGƯỜI CỨU BÓNG PICKLEBALL, NGƯỜI PHỤ NỮ BỊ GÃY GẬP XƯƠNG ĐÙI\n\nMột tai nạn thể thao nghiêm trọng vừa xảy ra gióng lên hồi chuông cảnh báo cho những ai đang tham gia phong trào tập luyện hiện nay.\n\nBệnh viện Hữu nghị Việt Đức vừa tiếp nhận điều trị cho chị T.N.V.H (34 tuổi, ngụ tại Hải Phòng) trong tình trạng gãy xương đùi nghiêm trọng, phần chân bị biến dạng. Vụ tai nạn xảy ra khi chị đang thi đấu pickleball. Trong khoảnh khắc nỗ lực lao người về phía trước để cứu một pha bóng sát lưới, chị không may vấp chân, ngã mạnh xuống mặt sân.\n\nCú ngã đột ngột với lực tác động quá lớn đã khiến xương đùi của nạn nhân gãy gập. Bệnh nhân lập tức được sơ cứu cố định và chuyển gấp lên tuyến trên để phẫu thuật điều trị.\n\nTheo các chuyên gia y tế, pickleball là môn thể thao có nhịp độ nhanh, đòi hỏi chuyển hướng đột ngột và phản xạ tức thì. Người chơi thể thao phong trào cần đặc biệt chú ý khởi động thật kỹ, trang bị giày đúng chuẩn bám sân và lượng sức mình trong các pha bóng khó để tránh chấn thương đáng tiếc.\n\nHãy chia sẻ ngay cho bạn bè và đồng đội trên sân tập để cùng nhau nâng cao tinh thần tập luyện an toàn!",
+      "hashtags": [
+        "#TinNong",
+        "#SucKhoe",
+        "#PickleballVietNam",
+        "#CanhBaoChanThuong"
+      ],
+      "timing": "15h30–16h30 hôm nay (đón đầu khung giờ trước khi người dân tan sở và chuẩn bị đi chơi thể thao buổi chiều tối)",
+      "source_url": "https://dantri.com.vn/suc-khoe/co-gai-gay-xuong-dui-khi-choi-pickleball-ke-ve-khoanh-khac-lao-don-bong-20261211091509042.htm",
+      "image_file": "bai-2.jpg"
+    },
+    {
+      "n": 3,
+      "topic_title": "Đấu giá thành công 3.790 căn hộ tái định cư Thủ Thiêm hơn 18.300 tỷ đồng",
+      "body_markdown": "BƯỚC NGOẶT ĐÔ THỊ: ĐẤU GIÁ THÀNH CÔNG 3.790 CĂN HỘ TÁI ĐỊNH CƯ THỦ THIÊM HƠN 18.300 TỶ ĐỒNG\n\nSau gần một thập kỷ với 4 lần tổ chức bất thành, khối tài sản khổng lồ tại Khu đô thị mới Thủ Thiêm cuối cùng đã chính thức tìm được chủ nhân mới.\n\nSáng ngày 11/12, phiên đấu giá công khai 5 lô đất cùng 3.790 căn hộ thuộc khu tái định cư Thủ Thiêm (TP.HCM) đã kết thúc thành công rực rỡ. Mức giá trúng đấu giá được xác định đạt hơn 18.313 tỷ đồng, cao hơn khoảng 60 tỷ đồng so với mức giá khởi điểm ban đầu.\n\nDự án này vốn được xây dựng phục vụ tái định cư cho người dân bị giải tỏa tại Thủ Thiêm nhưng sau đó được chuyển đổi sang mục tiêu thương mại do dôi dư quỹ nhà. Kể từ lần đấu giá đầu tiên vào năm 2017, khu nhà này đã trải qua 4 đợt mở bán nhưng đều không thành công vì nhiều rào cản về thủ tục và nguồn vốn lớn.\n\nViệc hoàn tất phiên đấu giá lần này không chỉ giúp thành phố thu về nguồn ngân sách đáng kể mà còn mở ra kỳ vọng hồi sinh một khối tài sản lớn bị bỏ trống nhiều năm, góp phần chỉnh trang diện mạo đô thị khu Đông TP.HCM.\n\nBạn kỳ vọng diện mạo khu căn hộ này sẽ thay đổi ra sao trong thời gian tới?",
+      "hashtags": [
+        "#TinNong",
+        "#BatDongSan",
+        "#ThuThiem",
+        "#TPHCM"
+      ],
+      "timing": "19h30–20h30 hôm nay (khung giờ vàng buổi tối, phù hợp với các tin tức kinh tế - xã hội có chiều sâu cần người xem đọc và thảo luận)",
+      "source_url": "https://thanhnien.vn/dau-gia-thanh-cong-3790-can-ho-thu-thiem-duoc-hon-18313-ti-dong-185261211103648822.htm",
+      "image_file": "bai-3.png"
+    }
+  ],
+  "notes": "Các chủ đề được lựa chọn bảo đảm tính đa dạng mảng nội dung (Nhân văn/Cứu nạn - Sức khỏe/Cảnh báo đời sống - Kinh tế/Đô thị). Cả 3 chủ đề đều xuất hiện đồng thời trên từ 2 đến 3 cơ quan báo chí chính thống sáng ngày 11/12/2026. Nội dung bài viết tuân thủ văn phong trung lập, an toàn và các số liệu được trích xuất hoàn toàn nguyên văn từ dữ liệu cung cấp."
+}
