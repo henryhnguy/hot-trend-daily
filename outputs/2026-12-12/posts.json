@@ -1,0 +1,93 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Từ khóa 'chuyển khoản' dẫn đầu xu hướng tìm kiếm với hơn 20.000+ lượt tra cứu trong ngày",
+      "Mảng kinh tế và đời sống có sự gia tăng quan tâm với 'lạm phát' (1.000+) và 'tuổi trẻ' (1.000+)",
+      "Vấn đề giấy tờ định danh ghi nhận tìm kiếm quanh từ khóa 'the căn cước' (500+)",
+      "Thể thao quốc tế ghi nhận sự quan tâm đến các trận đấu giải Nhật Bản như 'shimizu đấu với vissel kobe' (200+) và 'cerezo đấu với zelvia' (200+)",
+      "Các từ khóa xã hội và quân sự khác gồm 'ngừng bắn' (200+), 'huấn luyện viên' (200+), 'quỹ hoán đổi danh mục' (200+)"
+    ],
+    "Facebook": [
+      "Hình ảnh hàng nghìn người dân xếp hàng dưới mưa rét tham quan Triển lãm Quốc phòng tại sân bay Gia Lâm nhận được lượng chia sẻ lớn",
+      "Cảnh báo thủ đoạn đánh cắp thông tin cá nhân lập doanh nghiệp ma khiến nạn nhân bị nợ thuế và hoãn xuất cảnh thu hút nhiều bình luận",
+      "Thông tin Thanh tra Chính phủ kết luận 70 loại thuốc nhập khẩu bị đội giá trung bình 74,5% tạo làn sóng thảo luận mạnh",
+      "Vụ việc di dời hơn 200 trụ điện chắn giữa đường Nguyễn Thị Định (TP.HCM) nhận được phản hồi tích cực từ cộng đồng",
+      "Thời tiết nắng nóng kỷ lục trên 36 độ C vào tháng 12 tại TP.HCM và Nam Bộ được nhiều trang cộng đồng cập nhật"
+    ],
+    "TikTok": [
+      "Các đoạn video ghi lại cận cảnh dàn khí tài quân sự, xe bọc thép và màn biểu diễn của chó nghiệp vụ tại Triển lãm Quốc phòng thu hút lượng xem lớn",
+      "Nhiều nhà sáng tạo nội dung chia sẻ mẹo bảo mật tài khoản cá nhân và cách xử lý an toàn khi bất ngờ nhận tiền chuyển nhầm",
+      "Các clip recap lễ trao giải Vietnam iContent Awards 2026 với sự góp mặt của các nhân vật mạng nổi bật nhận được lượng tương tác cao"
+    ],
+    "X + Threads": [
+      "Người dùng bàn tán sôi nổi về trận so găng quyền Anh giữa Anthony Joshua và Tyson Fury với nhiều ý kiến tiếc nuối về diễn biến trận đấu",
+      "Thảo luận về an toàn dữ liệu số cá nhân, các rủi ro pháp lý liên quan đến lộ căn cước công dân và trách nhiệm giải trình thuế",
+      "Những trao đổi về giá vé máy bay du lịch Tết Dương lịch tăng cao cùng áp lực chi tiêu cuối năm"
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Hơn 100 người ở Hà Nội bỗng dưng thành giám đốc công ty ma do lộ thông tin",
+      "reason": "Tin cảnh báo xã hội thiết thực, có tính chia sẻ cao, liên quan trực tiếp đến rủi ro lộ dữ liệu cá nhân gắn liền với xu hướng tìm kiếm 'the căn cước' trên Google Trends.",
+      "source_url": "https://thanhnien.vn/hon-100-nguoi-o-ha-noi-trinh-bao-vi-bong-dung-thanh-giam-doc-doanh-nghiep-ma-185261212124021174.htm"
+    },
+    {
+      "rank": 2,
+      "title": "Hàng nghìn người dân đội mưa rét tham quan Triển lãm Quốc phòng quốc tế",
+      "reason": "Sự kiện thực tế trong ngày, xuất hiện đồng loạt trên nhiều mặt báo lớn, thu hút sự chú ý trực tiếp của đông đảo người dân tại Hà Nội.",
+      "source_url": "https://dantri.com.vn/the-gioi/hang-nghin-nguoi-dan-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-20261212105748001.htm"
+    },
+    {
+      "rank": 3,
+      "title": "Thầy giáo ở Lâm Đồng giao nộp công an 125 triệu đồng nhận nhầm",
+      "reason": "Câu chuyện mang tính lan tỏa tích cực, phù hợp xu hướng tìm kiếm 'chuyển khoản' tăng vọt trên Google Trends và đi kèm lời nhắc nhở an toàn tài chính.",
+      "source_url": "https://dantri.com.vn/thoi-su/thay-giao-o-lam-dong-nho-cong-an-tim-nguoi-chuyen-nham-125-trieu-dong-20261212082709642.htm"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Hơn 100 người ở Hà Nội bỗng dưng thành giám đốc công ty ma do lộ thông tin",
+      "body_markdown": "Bỗng một ngày bạn nhận thông báo bị tạm hoãn xuất cảnh vì nợ thuế hàng tỷ đồng dù chưa bao giờ đăng ký kinh doanh?\n\nĐây không còn là kịch bản giả định mà là tình trạng có thật vừa được cơ quan công an tiếp nhận tại Hà Nội. Trong năm 2026, hơn 100 người dân đã gửi đơn trình báo về việc thông tin cá nhân, số định danh bị các đối tượng xấu đánh cắp để đứng tên thành lập doanh nghiệp ma.\n\nĐa số các nạn nhân chỉ phát hiện sự việc khi làm thủ tục xuất cảnh du lịch, công tác hoặc tra cứu nghĩa vụ tài chính tại ngân hàng. Việc lộ lọt dữ liệu có thể bắt nguồn từ việc chụp ảnh căn cước gửi bừa bãi khi làm hồ sơ online, mua hàng qua mạng hoặc làm mất giấy tờ tùy thân.\n\nCơ quan chức năng khuyến cáo người dân tuyệt đối không chia sẻ ảnh chụp căn cước công dân lên các hội nhóm mạng xã hội, cẩn trọng khi thực hiện các giao dịch không rõ nguồn gốc. Người dân nên thường xuyên tra cứu mã số thuế cá nhân trên hệ thống của ngành thuế để phát hiện bất thường.\n\nBạn đã bao giờ kiểm tra xem mã số thuế của mình có bị người khác sử dụng trái phép hay chưa? Hãy chia sẻ ngay để người thân và bạn bè nâng cao cảnh giác!",
+      "hashtags": [
+        "#CanhBao",
+        "#BaoMatThongTin",
+        "#LuaDaoCongNghe",
+        "#PhapLuatDoiSong"
+      ],
+      "timing": "11h30–12h30 hôm nay (khung giờ nghỉ trưa, người dùng có nhiều thời gian đọc và share cảnh báo an toàn)",
+      "source_url": "https://thanhnien.vn/hon-100-nguoi-o-ha-noi-trinh-bao-vi-bong-dung-thanh-giam-doc-doanh-nghiep-ma-185261212124021174.htm",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Hàng nghìn người dân đội mưa rét tham quan Triển lãm Quốc phòng quốc tế",
+      "body_markdown": "Bất chấp thời tiết Hà Nội sáng nay có mưa phùn và gió lạnh, hàng nghìn người dân đã đổ về sân bay Gia Lâm để trực tiếp tham quan các trang thiết bị quân sự hiện đại.\n\nNgày 12/12, Triển lãm Quốc phòng quốc tế Việt Nam 2026 chính thức mở cửa phục vụ người dân vào tham quan tự do. Ngay từ sáng sớm, các lối vào đã chật kín người dân thuộc nhiều lứa tuổi, từ các cựu chiến binh, các bạn trẻ cho đến các gia đình có con nhỏ kiên nhẫn xếp hàng chờ đến lượt.\n\nTâm điểm chú ý của khách tham quan là khu vực trưng bày các tổ hợp khí tài do Việt Nam nghiên cứu sản xuất cùng vũ khí tiên tiến của các đối tác quốc tế như pháo tự hành, xe bọc thép, thiết bị bay không người lái và robot quân sự ứng dụng trí tuệ nhân tạo. Màn biểu diễn kỹ năng nghiệp vụ của lực lượng chức năng cũng nhận được sự tán thưởng lớn.\n\nDo lượng phương tiện dồn về khu vực triển lãm rất đông, lực lượng CSGT Đội số 5 đã bố trí tối đa quân số phân luồng giao thông từ xa để đảm bảo an toàn, tránh ùn tắc cục bộ.\n\nBạn đã lên kế hoạch ghé thăm triển lãm trong dịp này chưa? Hãy theo dõi hướng dẫn của lực lượng điều tiết và mặc ấm khi đi tham quan nhé!",
+      "hashtags": [
+        "#TrienLamQuocPhong2026",
+        "#QuanDoiNhanDan",
+        "#HaNoi",
+        "#TinNongXaHoi"
+      ],
+      "timing": "15h30–16h30 hôm nay (thời điểm buổi chiều cập nhật diễn biến ngày mở cửa đón khách tham quan)",
+      "source_url": "https://dantri.com.vn/the-gioi/hang-nghin-nguoi-dan-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-20261212105748001.htm",
+      "image_file": "bai-2.jpg"
+    },
+    {
+      "n": 3,
+      "topic_title": "Thầy giáo ở Lâm Đồng giao nộp công an 125 triệu đồng nhận nhầm",
+      "body_markdown": "Nhận được tin báo biến động số dư hơn một trăm triệu đồng từ tài khoản lạ, một người thầy giáo đã lập tức tìm đến công an để nhờ tìm người trả lại.\n\nCâu chuyện đẹp vừa diễn ra tại tỉnh Lâm Đồng. Khi thấy tài khoản ngân hàng của mình bất ngờ nhận số tiền 125 triệu đồng không rõ lý do, nam giáo viên đã chủ động đến trụ sở công an trình báo toàn bộ sự việc, nhờ lực lượng chức năng xác minh chủ tài khoản gửi nhầm để hoàn trả đầy đủ.\n\nHành động minh bạch và đúng đắn của thầy giáo nhận được nhiều lời khen ngợi. Thời gian gần đây, từ khóa chuyển khoản luôn nằm trong nhóm tìm kiếm cao do xuất hiện nhiều bẫy lừa đảo mượn danh chuyển nhầm tiền nhằm mục đích đòi nợ lãi suất cao.\n\nCơ quan chức năng lưu ý khi nhận được tiền lạ chuyển vào tài khoản, người dân tuyệt đối không tự ý rút ra chi tiêu hoặc chuyển trả lại theo hướng dẫn của người lạ qua điện thoại. Cách an toàn nhất là giữ nguyên tài khoản, thông báo cho ngân hàng phát hành và đến cơ quan công an gần nhất để xử lý theo quy định.\n\nMột hành động tử tế và lời nhắc nhở rất đáng lưu ý. Hãy lan tỏa thông điệp này để mọi người cùng biết cách bảo vệ bản thân khi giao dịch online!",
+      "hashtags": [
+        "#NguoiTotViecTot",
+        "#ChuyenKhoanNham",
+        "#CanhBaoNganHang",
+        "#SongDep"
+      ],
+      "timing": "19h30–20h30 hôm nay (buổi tối thư giãn, người dùng dễ tiếp nhận nội dung nhân văn kết hợp cảnh báo giao dịch)",
+      "source_url": "https://dantri.com.vn/thoi-su/thay-giao-o-lam-dong-nho-cong-an-tim-nguoi-chuyen-nham-125-trieu-dong-20261212082709642.htm",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "Ba chủ đề được chọn đại diện cho ba mảng nội dung riêng biệt theo đúng tiêu chí trang: 1 bài cảnh báo pháp luật/dữ liệu cá nhân, 1 bài sự kiện đời sống xã hội/triển lãm, 1 bài nhân văn/cảnh báo tài chính ngân hàng. Tất cả số liệu và chi tiết bài viết đều dựa hoàn toàn trên dữ liệu nguồn, các liên kết bài viết được trích xuất chính xác."
+}
