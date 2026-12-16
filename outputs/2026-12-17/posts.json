@@ -1,0 +1,99 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Bóng đá quốc tế chiếm ưu thế tuyệt đối trên bảng tìm kiếm Google Trends ngày 17/12",
+      "Trận đấu giữa Al Feiha và Al-Nassr có lượng tìm kiếm cao nhất với hơn 5.000 lượt (approx_traffic: 5000+)",
+      "Cuộc so tài Liverpool vs Bournemouth ghi nhận sự quan tâm lớn với hơn 5.000 lượt (approx_traffic: 5000+)",
+      "Trận Crystal Palace gặp Sunderland đạt mức quan tâm hơn 2.000 lượt (approx_traffic: 2000+)",
+      "Các trận đấu Cúp Nhà Vua Tây Ban Nha như Arosa SC vs Atletico Madrid, Reus FCR vs Real Sociedad, Girona vs Alaves đều đạt hơn 1.000 lượt tìm kiếm",
+      "Cặp đấu Napoli vs Fiorentina thu hút hơn 500 lượt tìm kiếm cùng các từ khóa riêng về Napoli (200+) và Cristiano Ronaldo (500+)"
+    ],
+    "Facebook": [
+      "Cộng đồng mạng chia sẻ rầm rộ hình ảnh và video vụ cháy tiểu cảnh Giáng sinh trước tòa nhà Diamond Plaza ở trung tâm TP.HCM vào tối 16/12",
+      "Người dân các tỉnh phía Bắc theo dõi sát thông tin không khí lạnh tăng cường tràn về khiến nền nhiệt giảm sâu, vùng núi có nơi dưới 11 độ C",
+      "Các bài đăng về phiên tòa xét xử vụ án BĐS Nhật Nam và thông tin chuẩn bị tuyên án Shark Thủy nhận được lượng tương tác và bình luận pháp lý lớn",
+      "Câu chuyện mẹ chồng tại miền Bắc mở 100 mâm cỗ, trao tặng ô tô làm hồi môn cho con dâu tái hôn gây bão chia sẻ nhờ tính nhân văn",
+      "Thông tin cảnh báo y tế về chủng virus sốt xuất huyết DEN-3 tái xuất sau 7 năm tại miền Nam được nhiều hội nhóm gia đình truyền tay nhau"
+    ],
+    "TikTok": [
+      "Nhiều tài khoản đăng tải clip ghi lại khoảnh khắc ngọn lửa bùng lên ở khu vực cây thông Noel Diamond Plaza, thu hút lượng xem lớn cùng lời cảnh báo về an toàn điện",
+      "Nội dung xoay quanh đám cưới đặc biệt khi mẹ chồng gả con dâu lên xu hướng với hàng loạt bình luận bày tỏ sự ngưỡng mộ cách đối nhân xử thế",
+      "Các video ngắn tóm tắt lời khai của các bị cáo trong đại án lừa đảo tài chính thu hút nhiều tranh luận về bài học đầu tư",
+      "Nội dung hướng dẫn phòng chống sốt xuất huyết và dấu hiệu trở nặng nhận được sự quan tâm của nhiều người dùng trẻ"
+    ],
+    "X + Threads": [
+      "Người dùng liên tục cập nhật diễn biến nhanh về vụ hỏa hoạn trước Diamond Plaza và bàn luận về công tác phòng cháy chữa cháy ở các điểm công cộng mùa lễ hội",
+      "Bàn luận sôi nổi về phiên tòa xét xử BĐS Nhật Nam và tính minh bạch trong huy động vốn",
+      "Nhiều bài đăng ngắn chia sẻ thời tiết rét buốt tại Hà Nội và các tỉnh phía Bắc kèm lời nhắc giữ ấm",
+      "Thảo luận về các trận đấu bóng đá châu Âu rạng sáng nay gắn với các từ khóa top trending"
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Cháy tiểu cảnh Giáng sinh trước Trung tâm thương mại Diamond Plaza ở TP.HCM",
+      "reason": "Sự việc diễn ra tối 16/12 ngay giữa trung tâm TP.HCM, hình ảnh trực quan lan truyền mạnh, mang tính cảnh báo an toàn phòng cháy chữa cháy rất cao trong mùa lễ hội.",
+      "source_url": "https://dantri.com.vn/thoi-su/chay-tieu-canh-giang-sinh-truoc-diamond-plaza-o-tphcm-20261216204732440.htm"
+    },
+    {
+      "rank": 2,
+      "title": "Chủng sốt xuất huyết DEN-3 tái xuất ở miền Nam sau 7 năm vắng bóng",
+      "reason": "Tin tức cảnh báo sức khỏe cộng đồng có mức độ lan tỏa và giá trị lưu trữ cao, đúng tiêu chí 'share để người thân biết' khi dịch bệnh kéo dài bất thường.",
+      "source_url": "https://vnexpress.net/chung-sot-xuat-huyet-den-3-tai-xuat-o-mien-nam-sau-7-nam-5156749.html"
+    },
+    {
+      "rank": 3,
+      "title": "Mẹ chồng tổ chức 100 mâm cỗ, tặng ô tô làm hồi môn gả con dâu tái hôn",
+      "reason": "Câu chuyện mang tính viral cảm xúc gia đình ấm áp, truyền cảm hứng tích cực và nhân văn, tạo sự cân bằng nội dung cho trang tin xã hội.",
+      "source_url": "https://vnexpress.net/bo-me-chong-tang-oto-lam-hoi-mon-ga-con-dau-cho-nguoi-khac-5156306.html"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Cháy tiểu cảnh Giáng sinh trước Trung tâm thương mại Diamond Plaza ở TP.HCM",
+      "body_markdown": "TP.HCM: HỎA HOẠN THIÊU RỤI TIỂU CẢNH GIÁNG SINH TRƯỚC DIAMOND PLAZA\n\nTối 16/12, khu vực trang trí tiểu cảnh đón Giáng sinh đặt phía trước Trung tâm thương mại Diamond Plaza (phường Sài Gòn, TP.HCM) bất ngờ bốc cháy dữ dội. Ngọn lửa cùng cột khói bốc lên khiến nhiều người dân và du khách đang tham quan quanh khu vực trung tâm một phen hoảng sợ.\n\nTheo thông tin ban đầu, vụ cháy đã thiêu rụi cây thông và một số mô hình tiểu cảnh trang trí ở sảnh ngoài. Ngay sau khi phát hiện sự cố, lực lượng chữa cháy tại chỗ đã nhanh chóng triển khai các biện pháp dập lửa và kịp thời khống chế hoàn toàn đám cháy, ngăn không để ngọn lửa lan rộng vào bên trong tòa nhà.\n\nSự cố trên là hồi chuông cảnh báo cho các địa điểm công cộng, trung tâm thương mại và hộ dân trong việc rà soát kỹ lưỡng hệ thống dây điện chiếu sáng tại các khu vực trang trí lễ hội cuối năm.\n\nBạn có mặt tại khu vực này khi xảy ra sự việc không? Hãy cùng chia sẻ thông tin và luôn chú ý an toàn phòng cháy chữa cháy nhé!\n\n#DiamondPlaza #TPHCM #ChayTieuCanh #TinNongXaHoi #AnToanPCCC",
+      "hashtags": [
+        "#DiamondPlaza",
+        "#TPHCM",
+        "#ChayTieuCanh",
+        "#TinNongXaHoi",
+        "#AnToanPCCC"
+      ],
+      "timing": "11h30–12h15 hôm nay (Khung giờ nghỉ trưa người dùng lướt tin tức, cập nhật diễn biến sự việc xảy ra tối qua tại trung tâm thành phố)",
+      "source_url": "https://dantri.com.vn/thoi-su/chay-tieu-canh-giang-sinh-truoc-diamond-plaza-o-tphcm-20261216204732440.htm",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Chủng sốt xuất huyết DEN-3 tái xuất ở miền Nam sau 7 năm vắng bóng",
+      "body_markdown": "CẢNH BÁO Y TẾ: CHỦNG SỐT XUẤT HUYẾT DEN-3 TÁI XUẤT Ở MIỀN NAM SAU 7 NĂM\n\nSau 7 năm gần như không ghi nhận, chủng virus sốt xuất huyết DEN-3 đã được phát hiện xuất hiện trở lại tại khu vực phía Nam. Đáng lo ngại, số ca mắc sốt xuất huyết tại miền Nam năm nay vẫn ở mức cao và kéo dài bất thường đến tận giữa tháng 12.\n\nViệc chủng DEN-3 tái xuất sau nhiều năm vắng bóng làm dấy lên lo ngại về nguy cơ bùng phát dịch, do miễn dịch cộng đồng đối với chủng này đã suy giảm. Điều này khiến nguy cơ bệnh diễn tiến nặng tăng cao khi người dân nhiễm phải.\n\nBộ Y tế lưu ý người dân: sốt xuất huyết rất dễ trở nặng vào ngày thứ 3 đến thứ 6 của bệnh, ngay cả khi bệnh nhân bắt đầu hạ sốt. Biến chứng sốc nguy hiểm thường xảy ra vào ngày thứ 4 hoặc thứ 5. Người bệnh tuyệt đối không được tự ý truyền dịch hoặc tự điều trị tại nhà khi chưa có chỉ định của bác sĩ.\n\nMọi người hãy chủ động diệt muỗi, lăng quăng và đến ngay cơ sở y tế khi có dấu hiệu sốt cao kéo dài. Chia sẻ ngay thông tin này để bảo vệ gia đình bạn nhé!\n\n#SotXuatHuyet #YTeCongDong #CanhBaoSucKhoe #VirusDengue #MienNam",
+      "hashtags": [
+        "#SotXuatHuyet",
+        "#YTeCongDong",
+        "#CanhBaoSucKhoe",
+        "#VirusDengue",
+        "#MienNam"
+      ],
+      "timing": "15h30–16h15 hôm nay (Khung giờ chiều thích hợp cho các bài viết cảnh báo sức khỏe gia đình, thu hút lượt lưu và gửi cho người thân)",
+      "source_url": "https://vnexpress.net/chung-sot-xuat-huyet-den-3-tai-xuat-o-mien-nam-sau-7-nam-5156749.html",
+      "image_file": "bai-2.webp"
+    },
+    {
+      "n": 3,
+      "topic_title": "Mẹ chồng tổ chức 100 mâm cỗ, tặng ô tô làm hồi môn gả con dâu tái hôn",
+      "body_markdown": "ẤM LÒNG: MẸ CHỒNG MỞ 100 MÂM CỖ, TẶNG Ô TÔ LÀM CỦA HỒI MÔN GẢ CON DÂU TÁI HÔN\n\nMột câu chuyện xúc động về tình nghĩa gia đình đang nhận được nhiều lời khen ngợi từ cộng đồng mạng khi bà Nguyễn Thị Mai (55 tuổi) tự tay đứng ra tổ chức hôn lễ chu toàn để gả con dâu là chị Hà Thị Chinh đi lấy chồng mới.\n\nĐám cưới diễn ra ngày 12/12 với quy mô 100 mâm cỗ được tổ chức ấm cúng ngay tại nhà bà Mai. Không chỉ đứng ra lo toan mọi nghi thức, bố mẹ chồng còn trao tặng một chiếc ô tô cùng vàng làm của hồi môn để chúc phúc cho con dâu khi bước vào cuộc sống hôn nhân mới.\n\nSau khi con trai qua đời nhiều năm trước, bà Mai luôn thương xót con dâu còn trẻ nhưng phải chịu cảnh cô đơn gánh vác việc gia đình. Thấu hiểu và yêu thương con dâu như con gái ruột, bà đã chủ động động viên, vun vén để chị Chinh tìm được bến đỗ bình yên.\n\nTình thương chân thành và sự bao dung luôn là điểm tựa đẹp nhất trong cuộc sống. Bạn có cảm nhận gì sau khi đọc câu chuyện ý nghĩa này?\n\n#CauChuyenNhanVan #TinhCamGiaDinh #MeChongConDau #AmAp #LanToaYeuThuong",
+      "hashtags": [
+        "#CauChuyenNhanVan",
+        "#TinhCamGiaDinh",
+        "#MeChongConDau",
+        "#AmAp",
+        "#LanToaYeuThuong"
+      ],
+      "timing": "19h30–20h30 hôm nay (Khung giờ vàng buổi tối, khán giả có xu hướng tiếp nhận những câu chuyện nhân văn, ấm áp để tương tác và bình luận)",
+      "source_url": "https://vnexpress.net/bo-me-chong-tang-oto-lam-hoi-mon-ga-con-dau-cho-nguoi-khac-5156306.html",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "3 chủ đề được chọn đáp ứng chính xác tiêu chí đa dạng thể loại: 1 tin nóng an toàn xã hội/đô thị (vụ cháy Diamond Plaza), 1 tin cảnh báo sức khỏe cộng đồng (chủng sốt xuất huyết DEN-3), 1 tin nhân văn đời sống (mẹ chồng gả con dâu). Tất cả các số liệu và tên riêng đều giữ đúng nguồn báo chí, source_url chuẩn xác để hệ thống tự động trích xuất ảnh minh họa."
+}
