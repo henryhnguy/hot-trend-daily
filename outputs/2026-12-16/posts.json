@@ -1,0 +1,92 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Từ khóa 'vịt' bất ngờ tăng vọt lên vị trí dẫn đầu với hơn 2.000+ lượt tìm kiếm sau vụ việc hy hữu mổ mề vịt thấy vàng ở Cà Mau.",
+      "Cụm từ 'tên lửa' ghi nhận hơn 1.000+ lượt tra cứu liên quan đến diễn biến xung đột quân sự quốc tế.",
+      "Các từ khóa như 'triệu tảo nhi' (200+), 'donald trump' (100+), 'kyiv' (200+) có lượng quan tâm ổn định.",
+      "Chủ đề y tế và chính sách với từ khóa 'thiết bị y tế' (200+) nhận được sự chú ý sau kết luận thanh tra mua sắm công.",
+      "Các từ khóa đời sống, thể thao khác gồm 'nguyễn văn toàn' (200+), 'rùa đầu to' (200+) và 'dinh dưỡng' (200+) duy trì lượng tương tác vừa phải."
+    ],
+    "Facebook": [
+      "Tâm điểm thảo luận dồn về phiên tòa xét xử vụ án Bất động sản Nhật Nam với số lượng bị hại kỷ lục gần 14.000 người và sự xuất hiện của ca sĩ Khánh Phương.",
+      "Thông tin xử phạt tài xế xe bán tải 24 triệu đồng do luồn lách, vượt đèn vàng tại TP.HCM nhận bão chia sẻ trên các hội nhóm lái xe.",
+      "Câu chuyện lạ kỳ nhặt được vàng thật trong mề vịt tại Cà Mau được người dùng chia sẻ rầm rộ với nhiều bình luận thích thú.",
+      "Tin tức về đợt không khí lạnh mạnh sắp tràn về miền Bắc được người dân chia sẻ nhắc nhở giữ ấm gia đình."
+    ],
+    "TikTok": [
+      "Nhiều đoạn video ghi nhận khung cảnh đông nghẹt, dựng rạp ngoài trời phục vụ xét xử vụ án Nhật Nam thu hút lượng xem lớn.",
+      "Các clip ngắn kể lại chuyện mổ mề vịt ra vàng thu hút sự tò mò và tạo xu hướng 'soi' mề gia cầm hài hước.",
+      "Video camera hành trình ghi lại pha luồn lách vượt đèn vàng của xe bán tải tại TP.HCM trở thành đề tài tranh luận về ý thức giao thông."
+    ],
+    "X + Threads": [
+      "Cộng đồng Threads chia sẻ nhiều góc nhìn cảnh báo tài chính cá nhân xoay quanh bài học từ vụ lừa đảo Nhật Nam.",
+      "Các thảo luận về mức phạt giao thông mới và việc trừ điểm bằng lái xe được bàn luận sôi nổi.",
+      "Tin tức về thời tiết rét đậm ở miền Bắc và dự báo kinh tế cuối năm được cập nhật nhanh."
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Xét xử đại án Bất động sản Nhật Nam lừa gần 5.000 tỷ đồng, ca sĩ Khánh Phương hầu tòa",
+      "reason": "Chủ đề nóng đa nền tảng, xuất hiện đồng loạt trên các báo lớn với quy mô gần 14.000 bị hại và có yếu tố người nổi tiếng thu hút sự quan tâm đặc biệt.",
+      "source_url": "https://dantri.com.vn/phap-luat/ca-si-khanh-phuong-deo-khau-trang-den-phien-toa-xet-xu-vo-cu-vu-thi-thuy-20261216100203724.htm"
+    },
+    {
+      "rank": 2,
+      "title": "Làm thịt vịt giao khách, người phụ nữ Cà Mau bất ngờ nhặt được vàng thật trong mề",
+      "reason": "Trực tiếp kích hoạt xu hướng tìm kiếm hàng đầu trên Google Trends với từ khóa 'vịt' (2.000+), tính lan tỏa tò mò cực cao.",
+      "source_url": "https://thanhnien.vn/lam-thit-2-con-vit-giao-khach-nguoi-phu-nu-o-ca-mau-nhat-duoc-vang-18526121611293992.htm"
+    },
+    {
+      "rank": 3,
+      "title": "Tài xế xe bán tải vượt đèn vàng, luồn lách ở TP.HCM bị phạt kịch khung 24 triệu đồng",
+      "reason": "Tin tức an toàn giao thông mang tính cảnh báo cộng đồng mạnh mẽ, đánh đúng hành vi phổ biến thường ngày của người đi đường.",
+      "source_url": "https://dantri.com.vn/phap-luat/tai-xe-xe-ban-tai-luon-lach-vuot-den-vang-o-tphcm-bi-phat-24-trieu-dong-20261216121414563.htm"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Xét xử đại án Bất động sản Nhật Nam lừa gần 5.000 tỷ đồng, ca sĩ Khánh Phương hầu tòa",
+      "body_markdown": "Hơn 14.000 người sập bẫy và số tiền thiệt hại lên tới gần 5.000 tỷ đồng, phiên tòa sơ thẩm đại án Nhật Nam đang khiến dư luận đặc biệt chú ý.\n\nSáng nay, TAND TP Hà Nội đã mở phiên xét xử sơ thẩm bị cáo Vũ Thị Thúy, Chủ tịch kiêm Tổng giám đốc Công ty CP Đầu tư Thương mại Bất động sản Nhật Nam về tội lừa đảo chiếm đoạt tài sản. Do số lượng người bị hại quá lớn, tòa án đã phải dựng rạp ngoài trời cùng hệ thống màn hình led để phục vụ quá trình xét xử kéo dài 10 ngày.\n\nĐáng chú ý, ca sĩ Khánh Phương đã có mặt tại phiên tòa từ sớm với diện mạo đeo khẩu trang kín mít. Nam ca sĩ được cơ quan tố tụng triệu tập với hai tư cách: vừa là bị hại, vừa là người có quyền lợi và nghĩa vụ liên quan. Trước đó, vụ việc bà trùm Nhật Nam huy động vốn với cam kết lãi suất khủng đã khiến hàng nghìn gia đình rơi vào cảnh kiệt quệ, nợ nần chồng chất.\n\nĐây là bài học đắt giá cho tất cả mọi người trước những chiêu trò cam kết lợi nhuận bất thường. Bạn nghĩ sao về trách nhiệm của những người liên quan trong vụ án này? Hãy chia sẻ ý kiến bên dưới.",
+      "hashtags": [
+        "#BatDongSanNhatNam",
+        "#KhanhPhuong",
+        "#TinNongPhapLuat",
+        "#CanhBaoLuaDao"
+      ],
+      "timing": "11h30–12h30 hôm nay (khung giờ nghỉ trưa có lưu lượng đọc tin thời sự, pháp đình cao nhất trong ngày)",
+      "source_url": "https://dantri.com.vn/phap-luat/ca-si-khanh-phuong-deo-khau-trang-den-phien-toa-xet-xu-vo-cu-vu-thi-thuy-20261216100203724.htm",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Làm thịt vịt giao khách, người phụ nữ Cà Mau bất ngờ nhặt được vàng thật trong mề",
+      "body_markdown": "Chuyện ngỡ như đùa nhưng hoàn toàn có thật: Đi làm thịt vịt thuê cho khách, người phụ nữ bỗng dưng nhặt được vàng thật ngay trong mề vịt.\n\nSự việc hy hữu vừa xảy ra tại Cà Mau khiến cộng đồng mạng không khỏi xôn xao, đồng thời đẩy từ khóa về vịt leo thẳng lên vị trí top đầu tìm kiếm trong ngày. Cụ thể, chị Trần Thị Luyến khi làm thịt 2 con vịt xiêm được gia đình nuôi thả hơn 2 năm để giao cho khách thì bất ngờ phát hiện vật thể lạ màu vàng sáng lấp lánh nằm lẫn bên trong mề.\n\nNghi ngờ đây là kim loại quý, chị đã đem ra tiệm vàng trên địa bàn để kiểm tra kỹ lưỡng. Kết quả xác nhận đây đúng là vàng thật. Chị Luyến cho biết do đàn vịt được nuôi thả tự nhiên ngoài vườn trong thời gian dài, nhiều khả năng chúng đã vô tình nuốt phải mẩu vàng rơi vãi trong lúc kiếm ăn. Thay vì đem bán, chị quyết định giữ lại món quà bất ngờ này để làm kỷ niệm may mắn cho gia đình.\n\nĐúng là lộc trời cho bất ngờ cuối năm. Nhà bạn đã bao giờ gặp trường hợp đặc biệt như thế này khi làm cơm chưa?",
+      "hashtags": [
+        "#ChuyenLaCoThat",
+        "#CaMau",
+        "#NhatDuocVang",
+        "#TinTucDoiSong"
+      ],
+      "timing": "15h30–16h30 hôm nay (khung giờ chiều phù hợp các tin đời sống giải trí, kỳ lạ kích thích tương tác)",
+      "source_url": "https://thanhnien.vn/lam-thit-2-con-vit-giao-khach-nguoi-phu-nu-o-ca-mau-nhat-duoc-vang-18526121611293992.htm",
+      "image_file": "bai-2.jpg"
+    },
+    {
+      "n": 3,
+      "topic_title": "Tài xế xe bán tải vượt đèn vàng, luồn lách ở TP.HCM bị phạt kịch khung 24 triệu đồng",
+      "body_markdown": "Bài học đắt giá cho thói quen lái xe vội vã: Chỉ một pha cố tình luồn lách và vượt đèn vàng, tài xế xe bán tải đã phải nhận mức phạt lên tới 24 triệu đồng.\n\nThông tin từ lực lượng chức năng TP.HCM cho biết, cơ quan công an đã tiến hành lập biên bản và ra quyết định xử phạt hành chính đối với nam tài xế điều khiển xe bán tải vì hàng loạt vi phạm nghiêm trọng. Theo hình ảnh trích xuất, tài xế này đã liên tục luồn lách, vượt xe trong trường hợp không được phép và không chấp hành hiệu lệnh của đèn tín hiệu giao thông khi cố tình phóng qua giao lộ lúc đèn đã chuyển sang màu vàng.\n\nTổng mức phạt cho các hành vi trên lên đến 24 triệu đồng. Chưa dừng lại ở đó, người điều khiển phương tiện còn bị trừ trực tiếp 4 điểm trên giấy phép lái xe theo đúng quy định hiện hành. Mức xử lý nghiêm minh này nhanh chóng nhận được sự đồng tình lớn từ cộng đồng mạng nhằm răn đe những hành vi coi thường an toàn giao thông trên phố.\n\nĐèn vàng là tín hiệu cảnh báo phải giảm tốc độ và dừng lại trước vạch dừng, tuyệt đối không phải tín hiệu để nhấn ga phóng nhanh. Mọi người hãy luôn lái xe cẩn trọng nhé!",
+      "hashtags": [
+        "#AnToanGiaoThong",
+        "#VuotDenVang",
+        "#PhatNguoi",
+        "#GiaoThongTPHCM"
+      ],
+      "timing": "19h30–20h30 hôm nay (khung giờ tối sau giờ tan tầm, người dùng online nhiều và rất quan tâm chủ đề giao thông)",
+      "source_url": "https://dantri.com.vn/phap-luat/tai-xe-xe-ban-tai-luon-lach-vuot-den-vang-o-tphcm-bi-phat-24-trieu-dong-20261216121414563.htm",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "3 chủ đề được tuyển chọn đúng 3 mảng nội dung riêng biệt theo tiêu chí của fanpage: 1 bài pháp luật/cảnh báo lừa đảo nổi cộm đa nền tảng (vụ BĐS Nhật Nam), 1 bài đời sống/độc lạ viral gắn với từ khóa top 1 Google Trends (nhặt vàng trong mề vịt), và 1 bài an toàn giao thông/chế tài răn đe (phạt 24 triệu vượt đèn vàng). Các số liệu, tên nhân vật và sự kiện đều được trích xuất chính xác 100% từ dữ liệu gốc, link báo thật đi kèm."
+}
