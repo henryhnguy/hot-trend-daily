@@ -1,0 +1,97 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Trận cầu tâm điểm Ngoại hạng Anh chelsea đấu với aston villa dẫn đầu lượt tìm kiếm với hơn 10.000 lượt",
+      "Các trận cầu La Liga như ath. bilbao đấu với betis đạt hơn 1.000 lượt tra cứu",
+      "CLB Benfica thu hút quan tâm với các cụm từ benfica vs (500+) và benfica (200+)",
+      "Giải vô địch Ả Rập Xê Út được chú ý qua từ khóa thứ hạng của al ittihad gặp al shabab đạt 200+ lượt",
+      "Các cầu thủ và CLB quốc tế như real betis, julián alvarez, alysson ghi nhận lượng tìm kiếm từ 100+ đến 200+",
+      "Từ khóa giải trí tổng hợp phim duy trì khoảng 200+ lượt tìm kiếm"
+    ],
+    "Facebook": [
+      "Thông tin vụ cháy lớn bùng phát tại cây xăng trên đường Tây Lân (quận Bình Tân, TP.HCM) khiến một ô tô bị thiêu rụi được chia sẻ rộng rãi với nhiều cảnh báo an toàn",
+      "Câu chuyện người đàn ông 48 tuổi ngã gãy xương, nhổ cỏ dại uống nước suối cầm cự 5 ngày dưới gầm cầu tạo làn sóng cảm phục và chia sẻ xúc động",
+      "Thông tin miền Bắc đón không khí lạnh mạnh gây rét đậm diện rộng đúng dịp Giáng sinh (25–28/12) được thảo luận sôi nổi khi người dân chuẩn bị kế hoạch vui chơi",
+      "Cộng đồng mạng bàn tán về kết quả vòng 13 V-League khi CLB Nam Định thắng Hà Nội 3-1 củng cố ngôi đầu và Quang Hải ghi bàn đẹp mắt"
+    ],
+    "TikTok": [
+      "Nhiều video hiện trường ghi lại cột khói đen và ngọn lửa lớn tại cây xăng Bình Tân thu hút lượng tương tác cao cùng các bình luận thót tim",
+      "Nội dung tái hiện và phỏng vấn vụ kỳ tích sống sót 5 ngày dưới gầm cầu lan tỏa thông điệp về nghị lực sống và tình cảm gia đình",
+      "Các video dự báo thời tiết Giáng sinh rét đậm tại miền Bắc kèm mẹo phối đồ giữ ấm thu hút người trẻ theo dõi",
+      "Video cắt ngắn bàn thắng của Quang Hải và các pha bóng kịch tính tại vòng 13 V-League nhận nhiều lượt xem từ fan bóng đá"
+    ],
+    "X + Threads": [
+      "Cộng đồng người dùng bàn luận nhiều về kết quả bóng đá Ngoại hạng Anh, phong độ của Chelsea, Man Utd và các tranh cãi quyết định của trọng tài",
+      "Các dòng trạng thái chia sẻ cảm xúc trước dự báo thời tiết rét đậm đúng ngày Noel ở miền Bắc, nhiều người nhắc nhau giữ ấm sức khỏe",
+      "Nhiều bài đăng nhắc nhở quy tắc an toàn cháy nổ khi tiếp nhiên liệu sau sự cố hỏa hoạn tại trạm xăng dầu ở TP.HCM"
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Cháy lớn tại cây xăng ở Bình Tân (TP.HCM), lửa bao trùm cả ô tô",
+      "reason": "Tin nóng an toàn khẩn cấp tại đô thị lớn, thu hút sự chú ý tức thì trên nhiều báo lớn như Dân trí và Thanh Niên vào tối 21/12.",
+      "source_url": "https://dantri.com.vn/thoi-su/chay-lon-o-cay-xang-tai-tphcm-khoi-lua-bao-trum-khu-vuc-20261221184347480.htm"
+    },
+    {
+      "rank": 2,
+      "title": "Kỳ tích sinh tồn 5 ngày dưới gầm cầu của người đàn ông ngã gãy xương",
+      "reason": "Câu chuyện giàu cảm xúc nhân văn, nghị lực sống phi thường được đồng loạt VnExpress và Thanh Niên phản ánh chi tiết.",
+      "source_url": "https://vnexpress.net/nguoi-dan-ong-ket-5-ngay-duoi-gam-cau-keu-cuu-nhung-khong-ai-nghe-5158418.html"
+    },
+    {
+      "rank": 3,
+      "title": "Miền Bắc đón đợt không khí lạnh mạnh, rét đậm diện rộng đúng dịp Giáng sinh",
+      "reason": "Tin thời tiết an sinh cộng đồng có tính chia sẻ cao, ảnh hưởng trực tiếp đến sinh hoạt và kế hoạch lễ hội của đông đảo bạn đọc.",
+      "source_url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-giang-sinh-5158289.html"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Cháy lớn tại cây xăng ở Bình Tân (TP.HCM), lửa bao trùm cả ô tô",
+      "body_markdown": "Khoảng 18h ngày 21/12, một vụ hỏa hoạn nghiêm trọng đã bất ngờ bùng phát tại cây xăng trên đường Tây Lân, phường Bình Tân, TP.HCM, khiến nhiều người xung quanh hốt hoảng tháo chạy.\n\nTheo lời các nhân chứng, ngọn lửa khởi phát từ khu vực trụ bơm xăng rồi nhanh chóng bùng lên dữ dội, bao trùm một chiếc ô tô đang dừng đỗ gần đó. Cột khói đen đặc cuồn cuộn bốc cao hàng chục mét giữa khu dân cư. Nhiều nhân viên và khách hàng chỉ kịp bỏ chạy thoát thân trong gang tấc khi lửa có nguy cơ bén sang các bồn chứa nhiên liệu.\n\nNhận được tin báo, lực lượng Cảnh sát phòng cháy chữa cháy và cứu nạn cứu hộ đã điều động nhiều phương tiện chuyên dụng cùng cán bộ, chiến sĩ khẩn trương đến hiện trường dập lửa, phong tỏa khu vực để ngăn chặn cháy lan. Đến khoảng 18h34 cùng ngày, đám cháy cơ bản đã được khống chế hoàn toàn.\n\nSự cố nguy hiểm này tiếp tục là lời cảnh tỉnh về an toàn cháy nổ tại các trạm nhiên liệu, đặc biệt trong đợt cao điểm đi lại cuối năm. Người dân khi vào đổ xăng cần tuyệt đối tuân thủ quy định tắt máy, không hút thuốc hoặc sử dụng điện thoại để tránh tai nạn đáng tiếc.\n\nBạn đã từng chứng kiến tình huống mất an toàn nào tại các trạm xăng chưa? Hãy cùng để lại bình luận cảnh báo cho mọi người nhé!",
+      "hashtags": [
+        "#TinNong",
+        "#ChayCayXang",
+        "#BinhTan",
+        "#TPHCM",
+        "#AnToanPCCC"
+      ],
+      "timing": "11h30–12h15 hôm nay (khung giờ nghỉ trưa, bạn đọc tích cực cập nhật tin tức an ninh xã hội đô thị)",
+      "source_url": "https://dantri.com.vn/thoi-su/chay-lon-o-cay-xang-tai-tphcm-khoi-lua-bao-trum-khu-vuc-20261221184347480.htm",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Kỳ tích sinh tồn 5 ngày dưới gầm cầu của người đàn ông ngã gãy xương",
+      "body_markdown": "Bị gãy tay và nứt xương chậu sau cú ngã từ trên thành cầu, một người đàn ông 48 tuổi đã vượt qua 5 ngày đêm ròng rã dưới gầm cầu hoang vắng bằng ý chí sinh tồn phi thường.\n\nNạn nhân là ông Trinh, 48 tuổi. Cú rơi mạnh từ thành cầu khiến ông bị tổn thương nặng vùng xương chậu và cánh tay, nằm bất động dưới đáy vực. Giữa cảnh đơn độc, ông liên tục cất tiếng kêu cứu nhưng tiếng xe cộ ầm ĩ trên cầu khiến không ai nghe thấy. Nỗi tuyệt vọng bao trùm khi trời tối dần và cái lạnh buốt ập đến.\n\nĐể cầm cự sự sống, ông Trinh đã nén những cơn đau xé thịt, dùng sức lực còn lại lết từng chút một về phía bờ suối gần đó để lấy nước uống. Suốt 5 ngày đêm, ông nhổ những bụi cỏ dại xung quanh nhai nuốt để chống chọi lại cơn đói lả. Đến khi người thân đi tìm kiếm gọi tên, ông đã vỡ òa đáp lời trong yếu ớt: 'Chị ba ơi, em đây nè'. Lực lượng cứu nạn cùng gia đình lập tức tiếp cận và đưa ông đến bệnh viện cấp cứu.\n\nKhao khát sống mãnh liệt đã giúp người đàn ông vượt qua ranh giới sinh tử một cách thần kỳ. Câu chuyện khiến nhiều người nghẹn ngào trước sức mạnh của ý chí con người.\n\nCùng gửi lời chúc ông Trinh mau chóng bình phục sức khỏe nhé mọi người!",
+      "hashtags": [
+        "#KyTich",
+        "#NghiLucSong",
+        "#ChuyenCamDong",
+        "#TinXaHoi",
+        "#NguoiTotViecTot"
+      ],
+      "timing": "15h15–16h00 hôm nay (khung giờ chiều phù hợp để lan tỏa câu chuyện nhân văn, kỳ tích cảm động)",
+      "source_url": "https://vnexpress.net/nguoi-dan-ong-ket-5-ngay-duoi-gam-cau-keu-cuu-nhung-khong-ai-nghe-5158418.html",
+      "image_file": "bai-2.webp"
+    },
+    {
+      "n": 3,
+      "topic_title": "Miền Bắc đón đợt không khí lạnh mạnh, rét đậm diện rộng đúng dịp Giáng sinh",
+      "body_markdown": "Sau hai ngày thời tiết ấm dần lên, các tỉnh miền Bắc chuẩn bị bước vào đợt rét đậm, rét hại trên diện rộng đúng vào thời điểm người dân đón Giáng sinh.\n\nTheo dự báo từ cơ quan khí tượng, một đợt không khí lạnh tăng cường có cường độ mạnh sẽ tràn xuống miền Bắc từ ngày 25 đến ngày 28/12. Đợt rét này sẽ khiến nền nhiệt toàn vùng giảm sâu, trời rét đậm kéo dài cả ngày lẫn đêm, đặc biệt các khu vực núi cao cần đề phòng rét hại nghiêm trọng và hiện tượng băng giá xuất hiện trở lại như đợt rét -6 độ C tại Fansipan vừa qua.\n\nĐợt không khí lạnh lần này rơi đúng vào đêm Noel và những ngày lễ hội cuối năm, thời điểm nhu cầu ra đường vui chơi, tụ tập ngoài trời tăng cao. Thời tiết thay đổi đột ngột rất dễ làm gia tăng nguy cơ mắc các bệnh về đường hô hấp và tim mạch, người lớn tuổi và trẻ nhỏ cần đặc biệt lưu tâm bảo vệ cơ thể.\n\nMọi người khi lên kế hoạch đi chơi Giáng sinh hãy nhớ trang bị áo khoác dày, khăn ấm và găng tay để vừa tận hưởng trọn vẹn không khí lễ hội vừa giữ gìn sức khỏe.\n\nHãy chia sẻ ngay thông tin thời tiết này cho bạn bè và người thân để cùng chuẩn bị đồ ấm đón Noel nhé!",
+      "hashtags": [
+        "#ThoiTiet",
+        "#KhongKhiLanh",
+        "#RetDam",
+        "#GiangSinh2026",
+        "#CanhBaoSucKhoe"
+      ],
+      "timing": "19h15–20h00 hôm nay (khung giờ vàng buổi tối, người dùng lướt mạng để cập nhật lịch trình thời tiết trước thềm Noel)",
+      "source_url": "https://vnexpress.net/mien-bac-se-ret-dam-dip-giang-sinh-5158289.html",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "3 chủ đề được chọn đại diện cho 3 mảng hoàn toàn khác nhau theo đúng tiêu chí: (1) Cảnh báo an toàn khẩn cấp đô thị, (2) Câu chuyện sinh tồn cảm xúc nhân văn, (3) Thời tiết an sinh cộng đồng đón sự kiện Giáng sinh. Toàn bộ thông tin, số liệu và liên kết đều đối soát chính xác theo dữ liệu báo chí cung cấp."
+}
