@@ -1,0 +1,94 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Từ khóa 'thứ hạng của cahn gặp câu lạc bộ bóng đá bắc ninh' dẫn đầu xu hướng tìm kiếm với hơn 20.000 lượt tra cứu sau trận đấu bù vòng 8 V-League.",
+      "Từ khóa 'tuấn voi' đạt hơn 2.000 lượt tìm kiếm sau khi Công an TP.HCM bắt giữ các đối tượng liên quan đến phim ca nhạc Bạn và Bè.",
+      "Cụm từ 'weather tomorrow' ghi nhận hơn 1.000 lượt tìm kiếm trước thông tin không khí lạnh tăng cường tràn xuống miền Bắc.",
+      "Các từ khóa quốc tế và thể thao như 'nba' ghi nhận hơn 500 lượt tìm kiếm.",
+      "Sự kiện thiên văn 'siêu trăng giáng sinh' thu hút hơn 200 lượt tra cứu.",
+      "Từ khóa doanh nghiệp 'fpt' ghi nhận hơn 200 lượt tìm kiếm trong ngày.",
+      "Cụm từ tìm kiếm địa điểm giao thông 'cảng hàng không quốc tế tân sơn nhất' đạt hơn 100 lượt quan tâm."
+    ],
+    "Facebook": [
+      "Cộng đồng mạng chia sẻ mạnh mẽ câu chuyện xúc động về hành trình chuyển trái tim hiến xuyên đêm Giáng sinh từ Phú Thọ vào TP.HCM ghép cho bé trai 13 tuổi.",
+      "Các diễn đàn bóng đá sôi nổi tranh luận về kết quả trận CAHN thắng Bắc Ninh 5-2 nhưng vẫn vuột mất ngôi vô địch lượt đi V-League vào tay Nam Định.",
+      "Nhiều hội nhóm địa phương chia sẻ cảnh báo an toàn thực phẩm sau khi cơ quan chức năng công bố nguyên nhân vụ gần 200 người ngộ độc bánh mì ở Hà Tĩnh do vi khuẩn Salmonella.",
+      "Thông tin không khí lạnh tràn về khiến nhiệt độ miền Bắc hạ sâu xuống dưới 10 độ C nhận được lượng tương tác và nhắc nhở giữ ấm lớn từ người dùng."
+    ],
+    "TikTok": [
+      "Xu hướng làm video ngắn tái hiện các khoảnh khắc ấm lòng dịp Giáng sinh, đặc biệt là hình ảnh đoàn xe CSGT mở đường luồng xanh vận chuyển tạng hiến.",
+      "Nội dung phân tích các pha bóng đẹp và bàn thắng của Đình Bắc trong trận thắng 5-2 của CAHN được các kênh thể thao reup liên tục.",
+      "Các clip chia sẻ mẹo phòng tránh ngộ độc thực phẩm và vi khuẩn Salmonella trong thức ăn đường phố thu hút sự chú ý của giới trẻ."
+    ],
+    "X + Threads": [
+      "Người dùng Threads bàn luận nhiều về chủ đề đạo đức trong nghệ thuật và vụ việc khởi tố các đối tượng liên quan phim ca nhạc bạo lực.",
+      "Các bài đăng ngắn về kỳ tích y khoa và nỗ lực điều phối tạng xuyên Việt nhận về nhiều lời chúc bình phục gửi đến bệnh nhi.",
+      "Chủ đề thời tiết rét đậm rét hại và dự báo băng giá vùng núi phía Bắc trở thành tâm điểm cập nhật trạng thái của giới trẻ."
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "CAHN thắng đậm Bắc Ninh 5-2 nhưng ngậm ngùi lỡ ngôi vô địch lượt đi V-League",
+      "reason": "Chủ đề bùng nổ top 1 Google Trends với hơn 20.000 lượt tìm kiếm, thu hút sự quan tâm lớn của người hâm mộ bóng đá trong nước.",
+      "source_url": "https://vnexpress.net/cahn-lo-co-hoi-vo-dich-luot-di-v-league-vi-hieu-so-5160341.html"
+    },
+    {
+      "rank": 2,
+      "title": "Hành trình nghìn cây số đưa trái tim hiến xuyên đêm Giáng sinh cứu sống bé trai 13 tuổi",
+      "reason": "Câu chuyện giàu cảm xúc, nhân văn sâu sắc, có tính lan tỏa tự nhiên rất cao trên mạng xã hội dịp Giáng sinh.",
+      "source_url": "https://vnexpress.net/dua-trai-tim-hien-vuot-nghin-km-dem-giang-sinh-ve-tp-hcm-cuu-be-trai-5160154.html"
+    },
+    {
+      "rank": 3,
+      "title": "Gần 200 người ngộ độc tiệm bánh mì ở Hà Tĩnh do thịt lợn và cá khô nhiễm khuẩn Salmonella",
+      "reason": "Thông tin mang tính cảnh báo cộng đồng cấp thiết về an toàn vệ sinh thực phẩm, thúc đẩy chia sẻ để người thân đề phòng.",
+      "source_url": "https://vnexpress.net/thit-lon-ca-kho-o-tiem-banh-mi-nhiem-khuan-salmonella-khien-gan-200-nguoi-ngo-doc-5160152.html"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "CAHN thắng đậm Bắc Ninh 5-2 nhưng ngậm ngùi lỡ ngôi vô địch lượt đi V-League",
+      "body_markdown": "Thắng tưng bừng 5-2 nhưng vẫn lỡ hẹn với ngôi đỉnh bảng, CLB Công an Hà Nội vừa trải qua một buổi tối đầy cảm xúc tại V-League.\n\nTối 25/12, trận đấu bù vòng 8 giữa CLB Công an Hà Nội và CLB Bắc Ninh đã diễn ra vô cùng kịch tính. Đội bóng ngành công an có màn trình diễn tấn công bùng nổ khi ghi tới 5 bàn thắng vào lưới đối thủ, trong đó tiền đạo trẻ Nguyễn Đình Bắc rực sáng với một cú đúp bàn thắng cùng một pha kiến tạo. Đây cũng là chiến thắng đậm nhất của CAHN kể từ đầu mùa giải.\n\nTuy nhiên, dù giành trọn 3 điểm để san bằng điểm số với đội đầu bảng Nam Định, CAHN vẫn ngậm ngùi xếp thứ hai sau khi giai đoạn lượt đi khép lại do kém về chỉ số phụ. CLB Nam Định chính thức trở thành nhà vô địch lượt đi V-League 2026-2027.\n\nDù chưa thể chiếm ngôi đầu, màn trình diễn thăng hoa vừa qua cho thấy sức mạnh đáng gờm của CAHN trong cuộc đua vô địch giai đoạn lượt về.\n\nBạn đánh giá thế nào về phong độ của Đình Bắc và cơ hội vô địch của CAHN mùa này? Hãy để lại ý kiến dưới phần bình luận nhé!",
+      "hashtags": [
+        "#VLeague",
+        "#CAHN",
+        "#BongDaVietNam",
+        "#DinhBac"
+      ],
+      "timing": "11h30–12h15 trưa nay, khung giờ nghỉ trưa người theo dõi thể thao cập nhật bảng xếp hạng và tin tức V-League.",
+      "source_url": "https://vnexpress.net/cahn-lo-co-hoi-vo-dich-luot-di-v-league-vi-hieu-so-5160341.html",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Hành trình nghìn cây số đưa trái tim hiến xuyên đêm Giáng sinh cứu sống bé trai 13 tuổi",
+      "body_markdown": "Một phép màu có thật trong đêm Giáng sinh khi trái tim của người hiến tạng đã vượt hơn 1.500 km để mang lại sự sống mới cho một em nhỏ.\n\nMột người bệnh không may chết não tại Phú Thọ đã hiến tặng mô tạng. Ngay trong đêm 24/12, các bác sĩ đã tiến hành lấy tạng và chạy đua với thời gian để vận chuyển trái tim bằng đường hàng không vào TP.HCM ghép cho bé trai 13 tuổi đang nguy kịch.\n\nNgay khi chuyến bay hạ cánh xuống sân bay Tân Sơn Nhất, Đội Cảnh sát giao thông đã lập tức mở luồng xanh khẩn cấp, dẫn đường cho xe cứu thương chở quả tim vượt gần 30 km giữa phố đêm chỉ trong 18 phút để kịp đưa vào phòng phẫu thuật.\n\nNhờ sự phối hợp nhịp nhàng giữa đội ngũ y bác sĩ hai miền và lực lượng dẫn đường, ca phẫu thuật ghép tim đã diễn ra thuận lợi, nhịp đập mới đã hồi sinh kỳ diệu trong lồng ngực bệnh nhi.\n\nHãy gửi một lời tri ân sâu sắc đến gia đình người hiến tạng và đội ngũ y bác sĩ tuyệt vời ở phần bình luận!",
+      "hashtags": [
+        "#KyTichYKhoa",
+        "#GhepTim",
+        "#HienTangCuuNguoi",
+        "#TinAmAp"
+      ],
+      "timing": "19h30–20h15 tối nay, khung giờ vàng thư giãn buổi tối rất phù hợp để tiếp nhận nội dung cảm xúc, truyền cảm hứng tích cực.",
+      "source_url": "https://vnexpress.net/dua-trai-tim-hien-vuot-nghin-km-dem-giang-sinh-ve-tp-hcm-cuu-be-trai-5160154.html",
+      "image_file": "bai-2.jpg"
+    },
+    {
+      "n": 3,
+      "topic_title": "Gần 200 người ngộ độc tiệm bánh mì ở Hà Tĩnh do thịt lợn và cá khô nhiễm khuẩn Salmonella",
+      "body_markdown": "Cảnh báo khẩn về an toàn thực phẩm khi cơ quan chức năng vừa xác định nguyên nhân vụ ngộ độc hàng loạt sau khi ăn bánh mì.\n\nTheo kết quả kiểm nghiệm từ cơ quan y tế, các mẫu thịt lợn và cá khô tẩm ướp tại tiệm bánh mì Tứ Quý 2 ở xã Đức Minh, tỉnh Hà Tĩnh đã dương tính với vi khuẩn Salmonella. Loại vi khuẩn nguy hiểm này cũng được tìm thấy trùng khớp trong các mẫu bệnh phẩm lấy từ những bệnh nhân nhập viện.\n\nVụ việc đáng tiếc trước đó đã khiến gần 200 người phải nhập viện cấp cứu trong tình trạng sốt, đau bụng dữ dội, nôn mửa và tiêu chảy sau khi ăn bánh mì mua tại cơ sở này. Hiện các cơ quan chức năng đang tiếp tục xử lý nghiêm vụ việc theo quy định pháp luật.\n\nVi khuẩn Salmonella thường phát triển mạnh trong thực phẩm không được nấu chín kỹ hoặc bảo quản sai cách, gây nhiễm trùng đường tiêu hóa nguy hiểm.\n\nHãy chia sẻ thông tin này để nhắc nhở người thân luôn cẩn trọng trong việc lựa chọn và bảo quản thực phẩm hằng ngày!",
+      "hashtags": [
+        "#CanhBaoSucKhoe",
+        "#AnToanThucPham",
+        "#NgoDocThucPham",
+        "#Salmonella"
+      ],
+      "timing": "15h30–16h15 chiều nay, thời điểm mọi người chuẩn bị cho bữa ăn chiều và dễ dàng chia sẻ cảnh báo cho bạn bè, người thân.",
+      "source_url": "https://vnexpress.net/thit-lon-ca-kho-o-tiem-banh-mi-nhiem-khuan-salmonella-khien-gan-200-nguoi-ngo-doc-5160152.html",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "3 chủ đề được chọn đại diện cho 3 mảng hoàn toàn khác nhau theo đúng tiêu chí: 1 Thể thao (top 1 Google Trends 20k+ searches), 1 Cảm xúc nhân văn (ghép tim xuyên Việt), 1 Cảnh báo an sinh xã hội (ngộ độc bánh mì Salmonella). Toàn bộ nội dung tuân thủ chặt chẽ sự thật trong bản tin, không sử dụng định dạng markdown trong body bài viết để đảm bảo hiển thị tự nhiên trên Facebook."
+}
