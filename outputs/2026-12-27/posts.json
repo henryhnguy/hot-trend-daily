@@ -1,0 +1,91 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Từ khóa 'thứ hạng của catphcm gặp câu lạc bộ bóng đá bình phước' dẫn đầu xu hướng tìm kiếm với hơn 5.000+ lượt tra cứu, phản ánh sự chú ý lớn dồn vào cục diện bảng xếp hạng bóng đá trong nước.",
+      "Loạt trận bóng đá Ngoại hạng Anh thu hút sự quan tâm rải rác: 'hull vs liverpool' (500+), 'spurs vs bournemouth' (500+), 'wolves đấu với swansea' (500+), 'west ham đấu với norwich' (500+).",
+      "Các cặp đấu và từ khóa bóng đá quốc tế khác như 'man city – hull city' (200+), 'jack hinshelwood' (500+), 'everton vs sunderland' (200+) ghi nhận lưu lượng tìm kiếm đều đặn.",
+      "Mối quan tâm của người dùng mạng tập trung chủ yếu vào bóng đá trong nước và bóng đá Anh dịp thi đấu cuối năm."
+    ],
+    "Facebook": [
+      "Người dùng chia sẻ mạnh các thông tin cảnh báo an toàn sinh hoạt cuối năm, nổi bật là vụ sự cố rơi thang máy khách sạn tại Bãi Sau và vụ cần cẩu đổ ra đường ở TP.HCM.",
+      "Thông tin đợt rét đậm diện rộng ở miền Bắc, băng giá bao phủ đỉnh Fansipan và Tây Côn Lĩnh nhận được lượng tương tác và chia sẻ cập nhật thời tiết du lịch rất cao.",
+      "Cộng đồng người hâm mộ bóng đá Việt Nam bàn tán sôi nổi về trận thua bất ngờ 0-3 của CLB Công an TP.HCM trước CLB Đồng Nai ngay tại sân Thống Nhất.",
+      "Các câu chuyện nhẹ nhàng, ấm áp dịp cuối năm như chú chó hoang xin đi nhờ xe máy nhận được nhiều lượt thả tim và bình luận tích cực."
+    ],
+    "TikTok": [
+      "Nhiều video ngắn ghi lại khung cảnh băng tuyết, sương muối tại các vùng núi cao phía Bắc thu hút hàng triệu lượt xem và chia sẻ.",
+      "Các đoạn clip trích đoạn bàn thắng của tiền vệ Lương Xuân Trường và diễn biến trận đấu tại V-League được các kênh thể thao re-up với tốc độ tương tác cao.",
+      "Nội dung đời sống động vật dễ thương, hài hước tiếp tục là xu hướng giữ chân người xem trẻ trên nền tảng."
+    ],
+    "X + Threads": [
+      "Thảo luận nhiều về diễn biến bất ngờ ở bảng xếp hạng các giải đấu thể thao trong nước và Ngoại hạng Anh.",
+      "Ý kiến trao đổi nhanh về công tác kiểm định an toàn tại các cơ sở lưu trú du lịch sau sự cố thang máy rơi.",
+      "Cập nhật thời tiết rét buốt kèm theo các chia sẻ bảo vệ sức khỏe người già và trẻ nhỏ khi nhiệt độ giảm sâu."
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Sự cố rơi thang máy khách sạn tại Vũng Tàu khiến 7 người trong một gia đình bị thương",
+      "reason": "Tin tức an toàn dân sinh có tính cảnh báo cộng đồng rất cao, được nhiều báo lớn đồng loạt đưa tin và tạo sự chú ý lớn từ dư luận.",
+      "source_url": "https://dantri.com.vn/thoi-su/roi-thang-may-khach-san-o-vung-tau-7-nguoi-trong-mot-gia-dinh-bi-thuong-20261226212617123.htm"
+    },
+    {
+      "rank": 2,
+      "title": "Địa chấn sân Thống Nhất: Xuân Trường ghi bàn, CLB Đồng Nai hạ gục Công an TP.HCM 3-0",
+      "reason": "Trực tiếp liên quan đến từ khóa top 1 Google Trends VN với hơn 5.000+ lượt tìm kiếm, tạo bất ngờ lớn tại giải bóng đá quốc nội.",
+      "source_url": "https://dantri.com.vn/the-thao/xuan-truong-ghi-ban-clb-dong-nai-bat-ngo-thang-dam-clb-cong-an-tphcm-20261226213830657.htm"
+    },
+    {
+      "rank": 3,
+      "title": "Chú chó hoang mê đi nhờ xe máy của người lạ gây bão mạng xã hội",
+      "reason": "Nội dung viral cảm xúc nhẹ nhàng về động vật, giúp cân bằng màu sắc thông tin trên page sau các tin tức thời sự căng thẳng.",
+      "source_url": "https://dantri.com.vn/doi-song/chu-cho-hoang-co-thoi-quen-nhay-len-xe-nguoi-la-di-nho-nhieu-nguoi-quy-men-20261226172339097.htm"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Sự cố rơi thang máy khách sạn tại Vũng Tàu khiến 7 người trong một gia đình bị thương",
+      "body_markdown": "CẢNH BÁO AN TOÀN DU LỊCH CUỐI NĂM: RƠI THANG MÁY KHÁCH SẠN, 7 NGƯỜI TRONG GIA ĐÌNH NHẬP VIỆN CẤP CỨU\n\nMột sự cố nghiêm trọng vừa xảy ra tại một khách sạn thuộc khu vực Bãi Sau, phường Vũng Tàu khi chiếc thang máy chở nhóm du khách bất ngờ gặp trục trặc kỹ thuật và rơi tự do từ tầng cao xuống tầng trệt.\n\nVụ việc khiến 7 người trong cùng một gia đình phải khẩn trương đưa đi cấp cứu tại bệnh viện, trong đó nhiều nạn nhân bị chấn thương, gãy xương ở vùng chân và một trường hợp đã phải chuyển lên cơ sở y tế tuyến trên để tiếp tục điều trị chuyên sâu.\n\nSự việc diễn ra trong bối cảnh các điểm du lịch đang bước vào đợt cao điểm phục vụ khách dịp nghỉ lễ và Tết Dương lịch. Cơ quan chức năng địa phương đã nhanh chóng có mặt để phong tỏa hiện trường, tiến hành khám nghiệm nhằm làm rõ nguyên nhân cũng như quy trình bảo trì, kiểm định định kỳ của thiết bị.\n\nĐây là lời cảnh báo rất lớn về vấn đề an toàn cơ sở vật chất tại các điểm lưu trú. Khi sử dụng thang máy, nếu phát hiện dấu hiệu rung lắc, phát ra tiếng động lạ hoặc quá tải trọng, người dân tuyệt đối không nên cố bước vào.\n\nBạn nghĩ sao về công tác rà soát an toàn thang máy tại các điểm du lịch hiện nay? Hãy chia sẻ ý kiến bên dưới để cùng lưu ý người thân khi đi du lịch.",
+      "hashtags": [
+        "#TinNongXaHoi",
+        "#VungTau",
+        "#CanhBaoAnToan",
+        "#SuCoThangMay"
+      ],
+      "timing": "11h30–12h15 hôm nay (khung giờ vàng nghỉ trưa, người dùng lướt tin tức cảnh báo an toàn xã hội)",
+      "source_url": "https://dantri.com.vn/thoi-su/roi-thang-may-khach-san-o-vung-tau-7-nguoi-trong-mot-gia-dinh-bi-thuong-20261226212617123.htm",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Địa chấn sân Thống Nhất: Xuân Trường ghi bàn, CLB Đồng Nai hạ gục Công an TP.HCM 3-0",
+      "body_markdown": "ĐỊA CHẤN TẠI SÂN THỐNG NHẤT: XUÂN TRƯỜNG TỎA SÁNG, ĐỒNG NAI THẮNG SỐC CÔNG AN TP.HCM 3-0\n\nBất ngờ lớn nhất của vòng đấu bù đã diễn ra ngay trên sân Thống Nhất khi CLB Công an TP.HCM bất ngờ gục ngã với tỉ số đậm 0-3 trước đối thủ đang đứng chót bảng là CLB Đồng Nai.\n\nDù có lợi thế sân nhà và được đánh giá cao hơn hẳn về lực lượng lẫn vị trí bảng xếp hạng, đội chủ nhà lại hoàn toàn bế tắc trước lối chơi kỷ luật của đối thủ. Bước ngoặt trận đấu diễn ra khi tiền vệ Lương Xuân Trường để lại dấu ấn đậm nét với pha lập công quan trọng, mở màn cho chiến thắng tưng bừng của đội khách.\n\nChiến thắng vang dội này không chỉ giúp CLB Đồng Nai giành trọn vẹn 3 điểm quý giá trong cuộc chiến trụ hạng mà còn trực tiếp xáo trộn trật tự nhóm cuối bảng, đẩy các đối thủ cạnh tranh vào thế khó. Ngược lại, trận thua trắng ngay trên sân nhà đặt ra nhiều bài toán nan giải cho ban huấn luyện CLB Công an TP.HCM trong giai đoạn tiếp theo của mùa giải.\n\nCục diện bóng đá trong nước đang chứng kiến những diễn biến kịch tính khó lường khi khoảng cách giữa các nhóm đội bị thu hẹp đáng kể.\n\nBạn ấn tượng nhất với màn trình diễn của cầu thủ nào trong trận đấu đầy bất ngờ này?",
+      "hashtags": [
+        "#BongDaVietNam",
+        "#VLeague",
+        "#XuanTruong",
+        "#SanThongNhat"
+      ],
+      "timing": "19h15–20h00 hôm nay (khung giờ tối sau bữa ăn, người hâm mộ thể thao theo dõi và bàn luận kết quả bóng đá)",
+      "source_url": "https://dantri.com.vn/the-thao/xuan-truong-ghi-ban-clb-dong-nai-bat-ngo-thang-dam-clb-cong-an-tphcm-20261226213830657.htm",
+      "image_file": "bai-2.jpg"
+    },
+    {
+      "n": 3,
+      "topic_title": "Chú chó hoang mê đi nhờ xe máy của người lạ gây bão mạng xã hội",
+      "body_markdown": "ĐÁNG YÊU HẾT NẤC: CHÚ CHÓ HOANG CỨ THẤY XE MÁY GIẢM TỐC LÀ NHẢY LÊN XIN ĐI NHỜ\n\nCâu chuyện về một chú chó hoang có tên Cha Thai tại tỉnh Khon Kaen đang khiến cộng đồng mạng thích thú bởi thói quen di chuyển vô cùng độc đáo.\n\nKhông có chủ nhân cố định, Cha Thai thường lang thang ở các khu vực công cộng nhưng lại có sở thích đặc biệt là chu du bằng xe máy. Mỗi khi thấy người đi đường chạy chậm lại hoặc xe còn yên trống phía sau, chú ta liền nhanh nhẹn tiếp cận và nhảy tót lên xe để xin một chuyến đi ké.\n\nĐiều đáng nói là Cha Thai rất khôn ngoan và thân thiện. Dù đi cùng người hoàn toàn xa lạ, chú chó vẫn ngồi ngoan ngoãn giữ thăng bằng suốt chặng đường, không hề gây nguy hiểm cho người lái. Rất nhiều tài xế và người dân quanh vùng khi nhận ra vị khách không mời mà đến này đều vui vẻ chở đi một đoạn rồi cho ăn bánh, vuốt ve.\n\nNhững hình ảnh và video ghi lại hành trình chu du kỳ lạ của chú cún được chia sẻ rầm rộ, mang lại tiếng cười và cảm xúc ấm áp cho nhiều người trong những ngày cuối năm.\n\nNếu bất ngờ gặp một chú cún đáng yêu xin đi nhờ xe trên đường như thế này, bạn có sẵn sàng dừng lại chở một đoạn không?",
+      "hashtags": [
+        "#CauChuyenDangYeu",
+        "#DongVat",
+        "#ThuCung",
+        "#LanToaYeuThuong"
+      ],
+      "timing": "15h30–16h15 hôm nay (khung giờ chiều làm việc cần các nội dung thư giãn, giải trí nhẹ nhàng)",
+      "source_url": "https://dantri.com.vn/doi-song/chu-cho-hoang-co-thoi-quen-nhay-len-xe-nguoi-la-di-nho-nhieu-nguoi-quy-men-20261226172339097.htm",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "3 bài đăng đã được phân bổ đồng đều theo 3 mảng nội dung riêng biệt theo đúng tiêu chí fanpage: 1 bài cảnh báo an toàn xã hội có tính share cao (sự cố thang máy), 1 bài thể thao sự kiện gắn với từ khóa top 1 Google Trends 5000+ (V-League/Xuân Trường), và 1 bài viral cảm xúc động vật nhẹ nhàng (chú chó đi nhờ xe). Toàn bộ nội dung tuân thủ đúng dữ liệu kiểm chứng, văn phong trung lập, an toàn."
+}
