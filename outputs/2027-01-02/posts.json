@@ -1,0 +1,93 @@
+{
+  "summaries": {
+    "Google Trends VN": [
+      "Trận đấu Ngoại hạng Anh giữa Leeds và Everton dẫn đầu lượng tìm kiếm với hơn 2.000 lượt (leeds đấu với everton: 2.000+)",
+      "Từ khóa liên quan câu lạc bộ Everton duy trì độ nóng thể thao đầu năm (everton: 500+)",
+      "Đội bóng Al Nassr của Ả Rập Xê Út tiếp tục được người hâm mộ bóng đá Việt Nam quan tâm theo dõi (al nasr: 500+, al nasser: 200+)",
+      "Các trận cầu bóng đá Anh khác thu hút lượt tra cứu như Burnley gặp Sheffield United (200+) và Leeds United (leed vs: 200+)",
+      "Các cụm từ liên quan giải bóng đá xứ sương mù như Burnley (100+), Hull City – Leeds (100+) và cầu thủ Crysencio Summerville (100+)",
+      "Từ khóa phong cách sống và giải trí Passion lọt top xu hướng tìm kiếm đầu ngày (passion: 100+)"
+    ],
+    "Facebook": [
+      "Cộng đồng mạng bức xúc và chia sẻ mạnh thông tin công an khởi tố đối tượng bịa đặt tin đồn 21 người nhiễm HIV đi tấn công người dân để câu like",
+      "Người dùng tại Hà Nội xôn xao bàn tán trước yêu cầu các ứng dụng gọi xe, giao hàng tắt nhận chuyến xe máy xăng vào vùng phát thải thấp",
+      "Phụ huynh học sinh chia sẻ quy định mới từ ngày 15/2 về việc trường công không thu hộ tiền ăn bán trú mà phụ huynh thanh toán trực tiếp cho đơn vị cung cấp",
+      "Hình ảnh người dân đón năm mới tại các điểm công cộng và tình hình giao thông kỳ nghỉ Tết Dương lịch 2027 được cập nhật liên tục"
+    ],
+    "TikTok": [
+      "Nhiều nhà sáng tạo nội dung lên video cảnh báo về các chiêu trò tung tin giả thất thiệt trên mạng xã hội để câu tương tác sau vụ việc ở TP.HCM",
+      "Các đoạn video hướng dẫn, chia sẻ kinh nghiệm vệ sinh thú cưng sau sự cố trẻ nhỏ bị ve chó ký sinh trong tai nhận nhiều lượt xem",
+      "Nội dung chia sẻ về những quy định giao thông và phương tiện xanh tại các đô thị lớn thu hút thảo luận của giới tài xế công nghệ trẻ"
+    ],
+    "X + Threads": [
+      "Bàn luận sôi nổi về chính sách quản lý giao thông đô thị và tác động đến cuộc sống của người lao động xe công nghệ khi lập vùng phát thải thấp",
+      "Ý kiến đồng tình với biện pháp xử lý nghiêm các cá nhân lan truyền tin đồn gây hoang mang dư luận",
+      "Thảo luận về tính minh bạch khi chuyển tiền ăn bán trú thanh toán thẳng cho nhà cung cấp suất ăn tại các trường học"
+    ]
+  },
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Khởi tố kẻ tung tin giả 21 người nhiễm HIV tấn công người dân để câu view",
+      "reason": "Chủ đề xuất hiện đồng loạt trên các đầu báo lớn, giải tỏa nỗi lo và bức xúc của người dân trước tin đồn thất thiệt ảnh hưởng an ninh trật tự.",
+      "source_url": "https://vnexpress.net/bia-tin-21-nguoi-nhiem-hiv-dung-hung-khi-lay-benh-de-cau-view-5162659.html"
+    },
+    {
+      "rank": 2,
+      "title": "Chặn điều hướng xe máy xăng vào vùng phát thải thấp tại Hà Nội",
+      "reason": "Chính sách quản lý giao thông mới tác động trực tiếp tới tài xế công nghệ và nhu cầu di chuyển thường ngày của đông đảo người dân đô thị.",
+      "source_url": "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html"
+    },
+    {
+      "rank": 3,
+      "title": "Cảnh báo ve chó làm tổ trong tai bé trai 6 tuổi vì ôm thú cưng mỗi ngày",
+      "reason": "Tin tức mang tính cảnh báo an toàn sinh hoạt gia đình rất cao, đánh trúng thói quen nuôi thú cưng dễ tạo sự đồng cảm và chia sẻ rộng rãi.",
+      "source_url": "https://thanhnien.vn/om-cho-cung-moi-ngay-ve-sinh-san-trong-ong-tai-be-trai-6-tuoi-185270101143533985.htm"
+    }
+  ],
+  "posts": [
+    {
+      "n": 1,
+      "topic_title": "Khởi tố kẻ tung tin giả 21 người nhiễm HIV tấn công người dân để câu view",
+      "body_markdown": "Hành vi câu like vô lương tâm đã phải trả giá đắt trước pháp luật!\n\nCơ quan chức năng vừa khởi tố, bắt tạm giam đối tượng Trần Hoàng Vũ về hành vi tung tin thất thiệt gây hoang mang nghiêm trọng trong dư luận. Trước đó, Vũ đã sử dụng tài khoản cá nhân để đăng tải câu chuyện bịa đặt rằng có một nhóm 21 thanh niên nhiễm HIV cầm hung khí tấn công người dân nhằm lây truyền bệnh.\n\nTại cơ quan điều tra, đối tượng thừa nhận hoàn toàn bịa ra nội dung giật gân trên với mục đích duy nhất là câu tương tác, tăng lượt theo dõi trên mạng xã hội. Thông tin thất thiệt này thời gian qua đã khiến rất nhiều người dân bất an, lo lắng khi ra đường vào ban đêm.\n\nCơ quan công an khuyến cáo người dùng mạng xã hội cần tỉnh táo trước các nguồn tin giật gân, không tự ý chia sẻ thông tin chưa kiểm chứng để tránh tiếp tay cho kẻ xấu và có nguy cơ bị xử lý hình sự.\n\nBạn nghĩ sao về chế tài xử lý với hành vi bịa đặt tin đồn nhảm này? Hãy để lại ý kiến dưới phần bình luận nhé!",
+      "hashtags": [
+        "#TinNongXaHoi",
+        "#CanhBaoTinGia",
+        "#PhapLuat",
+        "#CauView"
+      ],
+      "timing": "11h30–12h15 hôm nay (khung giờ nghỉ trưa người dùng lướt tin tức, dễ theo dõi các vụ việc pháp luật chấn chỉnh mạng xã hội)",
+      "source_url": "https://vnexpress.net/bia-tin-21-nguoi-nhiem-hiv-dung-hung-khi-lay-benh-de-cau-view-5162659.html",
+      "image_file": "bai-1.jpg"
+    },
+    {
+      "n": 2,
+      "topic_title": "Chặn điều hướng xe máy xăng vào vùng phát thải thấp tại Hà Nội",
+      "body_markdown": "Thay đổi lớn với các bác tài công nghệ và người dân thường xuyên đặt xe tại Thủ đô!\n\nNhằm từng bước hạn chế ô nhiễm môi trường, Công an thành phố Hà Nội đã đề nghị các nền tảng gọi xe và giao hàng công nghệ như Grab, Be, GSM, Lalamove tắt tính năng nhận chuyến và điều hướng tránh vùng phát thải thấp đối với xe máy chạy xăng cũng như ô tô không đạt chuẩn.\n\nTheo định hướng này, những phương tiện chưa đáp ứng tiêu chuẩn khí thải sẽ không được ứng dụng tự động định tuyến đi xuyên qua khu vực quy hoạch bảo vệ môi trường không khí. Yêu cầu đặt ra buộc các hãng xe công nghệ phải chủ động rà soát, đồng bộ dữ liệu kỹ thuật phương tiện của đối tác tài xế.\n\nQuy định mới kỳ vọng sẽ thúc đẩy nhanh quá trình chuyển dịch sang phương tiện giao thông xanh, giảm bớt khói bụi và áp lực tiếng ồn tại các trục đường trung tâm.\n\nCác bác tài và hành khách cần lưu ý lộ trình di chuyển khi quy định chính thức đi vào thực tế. Bạn thấy bước đi này của Hà Nội có khả thi không?",
+      "hashtags": [
+        "#GiaoThongHaNoi",
+        "#VungPhatThaiThap",
+        "#TaiXeCongNghe",
+        "#MoiTruong"
+      ],
+      "timing": "15h30–16h15 hôm nay (khung giờ chiều phù hợp để cập nhật tin tức hạ tầng, giao thông đô thị)",
+      "source_url": "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html",
+      "image_file": "bai-2.jpg"
+    },
+    {
+      "n": 3,
+      "topic_title": "Cảnh báo ve chó làm tổ trong tai bé trai 6 tuổi vì ôm thú cưng mỗi ngày",
+      "body_markdown": "Lời cảnh tỉnh sâu sắc cho các gia đình có thói quen cho trẻ nhỏ ôm ấp thú cưng!\n\nMột bé trai 6 tuổi tại Tây Ninh vừa được người nhà đưa đến cơ sở y tế trong tình trạng ngứa ngáy vùng tai liên tục, dù đã uống thuốc nhưng không thuyên giảm. Qua thăm khám nội soi, các bác sĩ bàng hoàng phát hiện cả cá thể ve chó trưởng thành cùng ổ trứng đang sinh sôi ngay bên trong ống tai của cháu bé.\n\nNguyên nhân được xác định do bé thường xuyên ôm ấp, ngủ cùng chó cưng trong nhà mỗi ngày mà không được kiểm tra vệ sinh ký sinh trùng kỹ lưỡng. Sau thủ thuật gắp dị vật và làm sạch, sức khỏe vùng tai của bệnh nhi đã dần ổn định.\n\nCác bác sĩ khuyến cáo, ký sinh trùng từ thú nuôi có thể bò vào tai, mũi, gây tổn thương thính lực và nhiễm trùng nghiêm trọng. Phụ huynh nuôi thú cưng cần tắm rửa, nhỏ thuốc diệt ve định kỳ và hạn chế để trẻ tiếp xúc quá gần mặt thú nuôi.\n\nNhà bạn có đang nuôi chó mèo không? Hãy kiểm tra ngay và chia sẻ thông tin này để người thân cùng phòng tránh nhé!",
+      "hashtags": [
+        "#CanhBaoSucKhoe",
+        "#ChamSocTreEm",
+        "#ThuCung",
+        "#MeoVatGiaDinh"
+      ],
+      "timing": "19h30–20h30 hôm nay (khung giờ vàng buổi tối, các gia đình quây quần và tương tác cao với các bài viết cảnh báo đời sống)",
+      "source_url": "https://thanhnien.vn/om-cho-cung-moi-ngay-ve-sinh-san-trong-ong-tai-be-trai-6-tuoi-185270101143533985.htm",
+      "image_file": "bai-3.jpg"
+    }
+  ],
+  "notes": "3 chủ đề đã được cân đối kỹ theo tiêu chuẩn của trang: Bài 1 về an ninh trật tự - răn đe tin giả (pháp luật); Bài 2 về quản lý phương tiện xanh tại Hà Nội (giao thông - dân sinh); Bài 3 về sự cố y tế từ thú cưng (sức khỏe gia đình, tính chia sẻ cao). Nội dung cam kết trung lập, số liệu trích xuất chính xác từ nguồn báo, source_url sử dụng đúng link từ tập dữ liệu."
+}
